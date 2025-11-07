@@ -1,0 +1,71 @@
+
+
+.startScreen {
+    position: absolute;
+    width: 100%;
+    height: 100%;
+    top: 0;
+    left: 0;
+    display: flex;
+    align-items: center;
+    justify-content: start;
+    flex-direction: column;
+}
+.blurreedBg {
+    position: fixed;
+    width: 100%;
+    height: 100%;
+    top: 0;
+    left: 0;
+    background: url("/paczkomat.jpg");
+    background-size: cover;
+    filter: blur(25px) brightness(40%);
+    z-index: -2;
+}
+
+.startScreenContent {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    gap: 1rem;
+    flex-direction: column;
+    width: min(1600px, 100%);
+    padding-bottom: 10%;
+}
+/* .startScreenContent div{
+    width: 100%;
+} */
+
+/* .startScreen h3 {
+    margin: 0 0 1rem 0;
+    padding: 0.2rem;
+    background-color: rgb(180, 173, 141);
+    color: black;
+    border-radius: 0.5rem;
+} */
+ .startScreen h3 {
+  font-size: 1rem;
+  font-weight: 700;
+  text-transform: uppercase;
+  color: #ffffff;
+  border-bottom: 1px solid #ddd;
+  margin: 20px 0 10px;
+  padding-bottom: 4px;
+}
+
+.contentContainer {
+    width: 100%;
+}
+
+.floating {
+    position: fixed;
+    left: 0;
+    bottom: 0;
+    width: 100%;
+    z-index: 30000;
+
+    background: #2b2b2b;
+    border-radius: 1rem 1rem 0rem 0;
+    border: 1px solid #666666;
+    padding: 0.5rem;
+}

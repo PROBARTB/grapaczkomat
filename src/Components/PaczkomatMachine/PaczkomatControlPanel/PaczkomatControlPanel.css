@@ -1,0 +1,254 @@
+.paczkomatControlPanel {
+
+}
+
+.paczkomatControlPanel .screen {
+    width: calc(var(--_size) * 4);
+    height: calc(var(--_size) * 5);
+    background: #ffe600;
+    color: black;
+    padding: 8% 5%;
+    position: relative;
+}
+.screenLayout {
+    display: flex;
+    flex-direction: column;
+    gap: 2%;
+    height: 92%;
+}
+.footer {
+    position: absolute;
+    bottom: 0; left: 0;
+    width: 100%;
+    height: 8%;
+    background: #ffffff;
+    font-size: calc(var(--_size) * 0.15);
+    text-transform: uppercase;
+    font-weight: bold;
+    display: flex;
+    padding: 2% 5%;
+    align-items: center;
+}
+.paczkomatControlPanel .screen .header {
+    width: 80%;
+}
+.paczkomatControlPanel .screen h2{
+    text-transform: uppercase;
+    font-size: calc(var(--_size) * 0.25);
+    margin: 0;
+    text-align: left;
+    line-height: calc(var(--_size) * 0.3);
+}
+.paczkomatControlPanel .screen h3{
+    text-transform: uppercase;
+    font-size: calc(var(--_size) * 0.25);
+    font-weight: normal;
+    margin: 0;
+    text-align: left;
+    line-height: calc(var(--_size) * 0.3);
+}
+.paczkomatControlPanel .screen h4{
+    font-size: calc(var(--_size) * 0.15);
+    font-weight: normal;
+    margin: 0;
+    text-align: left;
+}
+.paczkomatControlPanel .screen h5 {
+    font-size: calc(var(--_size) * 0.14);
+    font-weight: bold;
+    margin: 0;
+    width: 100%;
+    text-align: left;
+}
+.paczkomatControlPanel .screen p {
+    font-size: calc(var(--_size) * 0.12);
+    font-weight: bold;
+    margin: 0;
+    width: 100%;
+    text-align: left;
+}
+.paczkomatControlPanel .screen .bigValue {
+    font-size: calc(var(--_size) * 0.25);
+    font-weight: bold;
+}
+
+.paczkomatControlPanel .screen button {
+    padding: calc(var(--_size) * 0.01) calc(var(--_size) * 0.32);
+    margin: 0;
+    border-radius: 0;
+    height: calc(var(--_size) * 0.35);
+    background: #303030;
+    border: calc(var(--_size) * 0.05) solid #303030 ;
+    color: white;
+    outline: 0;
+    font-size: calc(var(--_size) * 0.1);
+    font-weight: bold;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    text-transform: uppercase;
+    position: relative;
+}
+.paczkomatControlPanel .screen .secondaryBtn {
+    padding: calc(var(--_size) * 0.01) calc(var(--_size) * 0.32);
+    height: calc(var(--_size) * 0.35);
+    background: linear-gradient(#ffffff, #e0e0e0);
+    border: calc(var(--_size) * 0.05) solid #ffffff;
+    color: black;
+    outline: 0;
+    font-size: calc(var(--_size) * 0.1);
+}
+.paczkomatControlPanel .screen .biggerBtn {
+    padding: calc(var(--_size) * 0.2) calc(var(--_size) * 0.3);
+}
+.paczkomatControlPanel .screen button.right::after{
+    content: "";
+    position: absolute;
+    right: 2%;
+    height: calc(var(--_size) * 0.2);
+    aspect-ratio: 1 / 1;
+    background-image: url("/arrow-yellow.png");
+    background-size: contain;
+    background-repeat: no-repeat;
+    background-position: center;
+}
+.paczkomatControlPanel .screen .secondaryBtn.right::after{
+    content: "";
+    position: absolute;
+    right: 2%;
+    height: calc(var(--_size) * 0.2);
+    aspect-ratio: 1 / 1;
+    background-image: url("/arrow-black.png");
+    background-size: contain;
+    background-repeat: no-repeat;
+    background-position: center;
+}
+.paczkomatControlPanel .screen button.left::after{
+    content: "";
+    position: absolute;
+    left: 2%;
+    height: calc(var(--_size) * 0.2);
+    aspect-ratio: 1 / 1;
+    background-image: url("/arrow-yellow.png");
+    background-size: contain;
+    background-repeat: no-repeat;
+    background-position: center;
+    transform: rotate(180deg);
+}
+.paczkomatControlPanel .screen .secondaryBtn.left::after{
+    content: "";
+    position: absolute;
+    left: 2%;
+    height: calc(var(--_size) * 0.2);
+    aspect-ratio: 1 / 1;
+    background-image: url("/arrow-black.png");
+    background-size: contain;
+    background-repeat: no-repeat;
+    background-position: center;
+    transform: rotate(180deg);
+}
+.paczkomatControlPanel .screen .btnGroup {
+    width: 100%;
+    display: grid;
+    grid-template-columns: repeat(2, 1fr);
+    gap: 2px;
+}
+.paczkomatControlPanel .screen .container {
+    display: flex;
+    justify-content: space-evenly;
+    gap: 5%;
+}
+.paczkomatControlPanel .screen .containerColumn {
+    display: flex;
+    flex-direction: column;
+    height: 100%;
+    justify-content: space-evenly;
+    gap: 5%;
+}
+.paczkomatControlPanel .screen .inputContainerGroup {
+    display: flex;
+    flex-direction: column;
+    justify-content: space-between;
+}
+.paczkomatControlPanel .screen .inputPanel {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: calc(var(--_size) * 0.03);
+}
+.paczkomatControlPanel .screen .inputPanel button {
+    padding: calc(var(--_size) * 0.05) calc(var(--_size) * 0.2);
+    border: calc(var(--_size) * 0.05) solid #ffffff;
+    border-radius: 0;
+    background: linear-gradient(#ffffff, #e0e0e0);
+    color: black;
+    outline: 0;
+    margin: 0;
+    font-family: inherit;
+    font-size: calc(var(--_size) * 0.15);
+}
+.paczkomatControlPanel .screen .inputPanel .backBtn {
+    grid-column: 2 / -1;
+}
+.paczkomatControlPanel .screen button:active {
+    background: linear-gradient(#ffffff, #e0e0e0);
+    color: black;
+    border-color: #ffffff;
+}
+.paczkomatControlPanel .screen .secondaryBtn:active, .paczkomatControlPanel .screen .inputPanel button:active {
+    background: linear-gradient(#353535, #5c5c5c);
+    color: white;
+    border-color: #353535;
+}
+ .paczkomatControlPanel .screen .inputContainer {
+    display: flex;
+    flex-direction: column;
+    gap: calc(var(--_size) * 0.04);
+}
+ .paczkomatControlPanel .screen .inputGroup {
+    display: flex;
+    gap: calc(var(--_size) * 0.05);
+}
+ .paczkomatControlPanel .screen input{
+    background: 0;
+    outline: 0;
+    margin: 0;
+    border: calc(var(--_size) * 0.05) solid white;
+    color: black;
+    border-radius: 0;
+    font-size: calc(var(--_size) * 0.2);
+    width: 100%;
+    height: calc(var(--_size) * 0.4);
+    text-align: center;
+    font-weight: bold;
+}
+ .paczkomatControlPanel .screen input.active{
+    border: calc(var(--_size) * 0.05) solid black;
+}
+
+.screen img {
+    width: 20%;
+}
+
+.screen .containerCenter {
+    height: 100%;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    flex-direction: column;
+    gap: 5%;
+}
+
+.screen .inpostLogo {
+    position: absolute;
+    top: 2%;
+    right: 5%;
+}
+
+.screen .feedbackSuccess {
+    text-transform: uppercase;
+    color: black;
+}
+.screen .feedbackError {
+    text-transform: uppercase;
+    color: red;
+}

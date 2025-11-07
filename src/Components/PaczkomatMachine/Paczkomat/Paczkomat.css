@@ -1,0 +1,40 @@
+.paczkomat {
+  /* --_size: 2rem; */
+  --_gap: 0.15;
+  /* --_locker-width: 4; */
+  width: calc(var(--_size) * (var(--_width) + (var(--_width) + 1) * var(--_gap)));
+  display: flex;
+  gap: calc(var(--_gap) * var(--_size));
+  perspective: 1000px;
+  background-color: #505050;
+  padding: calc(var(--_gap) * var(--_size));
+}
+
+.column {
+  display: flex;
+  flex-direction: column;
+  gap: calc(var(--_gap) * var(--_size));
+}
+
+.controlColumnNew {
+  width: calc(var(--_size) * (var(--_locker-width) + (var(--_locker-width) - 1) * var(--_gap)));
+  flex: 1;
+  background: #201f25;
+  color: white;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+
+.controlPanel{
+  width: calc(var(--_size) * (var(--_locker-width) + (var(--_locker-width) - 1) * var(--_gap)));
+  height: calc(var(--_size) * 4);
+  flex: 1;
+  background: #201f25;
+  outline: calc(var(--_size) * (var(--_gap) * 0.5)) solid #201f25;
+  border-radius: 0.1rem;
+  color: white;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}

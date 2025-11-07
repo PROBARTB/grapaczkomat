@@ -1,0 +1,3745 @@
+{
+  "success": true,
+  "data": {
+    "lockers": [
+      {
+        "id": "1",
+        "number": "454481",
+        "openCodes": [
+          "342346"
+        ],
+        "type": "full",
+        "coords": {
+          "col": 0,
+          "row": 0
+        },
+        "size": "L",
+        "packageID": "1",
+        "puzzleIDs": [
+          "20",
+          "21"
+        ]
+      },
+      {
+        "id": "2",
+        "number": "758536",
+        "openCodes": [],
+        "type": "empty",
+        "coords": {
+          "col": 0,
+          "row": 1
+        },
+        "size": "M",
+        "packageID": null,
+        "puzzleIDs": []
+      },
+      {
+        "id": "3",
+        "number": "121954",
+        "openCodes": [],
+        "type": "empty",
+        "coords": {
+          "col": 0,
+          "row": 2
+        },
+        "size": "M",
+        "packageID": null,
+        "puzzleIDs": []
+      },
+      {
+        "id": "4",
+        "number": "133405",
+        "openCodes": [],
+        "type": "bomb",
+        "coords": {
+          "col": 0,
+          "row": 3
+        },
+        "size": "M",
+        "packageID": null,
+        "puzzleIDs": []
+      },
+      {
+        "id": "5",
+        "number": "653000",
+        "openCodes": [],
+        "type": "empty",
+        "coords": {
+          "col": 0,
+          "row": 4
+        },
+        "size": "M",
+        "packageID": null,
+        "puzzleIDs": []
+      },
+      {
+        "id": "6",
+        "number": "201786",
+        "openCodes": [],
+        "type": "empty",
+        "coords": {
+          "col": 0,
+          "row": 5
+        },
+        "size": "M",
+        "packageID": null,
+        "puzzleIDs": []
+      },
+      {
+        "id": "7",
+        "number": "772606",
+        "openCodes": [
+          "580925"
+        ],
+        "type": "full",
+        "coords": {
+          "col": 0,
+          "row": 6
+        },
+        "size": "L",
+        "packageID": "2",
+        "puzzleIDs": [
+          "43",
+          "44"
+        ]
+      },
+      {
+        "id": "8",
+        "number": "960975",
+        "openCodes": [
+          "944359"
+        ],
+        "type": "full",
+        "coords": {
+          "col": 1,
+          "row": 0
+        },
+        "size": "L",
+        "packageID": "3",
+        "puzzleIDs": [
+          "56",
+          "57"
+        ]
+      },
+      {
+        "id": "9",
+        "number": "046181",
+        "openCodes": [],
+        "type": "bomb",
+        "coords": {
+          "col": 1,
+          "row": 1
+        },
+        "size": "M",
+        "packageID": null,
+        "puzzleIDs": []
+      },
+      {
+        "id": "10",
+        "number": "203180",
+        "openCodes": [
+          "766481"
+        ],
+        "type": "full",
+        "coords": {
+          "col": 1,
+          "row": 2
+        },
+        "size": "M",
+        "packageID": "4",
+        "puzzleIDs": [
+          "7",
+          "8"
+        ]
+      },
+      {
+        "id": "11",
+        "number": "535117",
+        "openCodes": [],
+        "type": "bomb",
+        "coords": {
+          "col": 1,
+          "row": 3
+        },
+        "size": "M",
+        "packageID": null,
+        "puzzleIDs": []
+      },
+      {
+        "id": "12",
+        "number": "479001",
+        "openCodes": [
+          "126200"
+        ],
+        "type": "full",
+        "coords": {
+          "col": 1,
+          "row": 4
+        },
+        "size": "M",
+        "packageID": "5",
+        "puzzleIDs": [
+          "36",
+          "37"
+        ]
+      },
+      {
+        "id": "13",
+        "number": "611830",
+        "openCodes": [
+          "517170"
+        ],
+        "type": "full",
+        "coords": {
+          "col": 1,
+          "row": 5
+        },
+        "size": "M",
+        "packageID": "6",
+        "puzzleIDs": [
+          "11",
+          "12"
+        ]
+      },
+      {
+        "id": "14",
+        "number": "345431",
+        "openCodes": [
+          "881421"
+        ],
+        "type": "full",
+        "coords": {
+          "col": 1,
+          "row": 6
+        },
+        "size": "L",
+        "packageID": "7",
+        "puzzleIDs": [
+          "52",
+          "53"
+        ]
+      },
+      {
+        "id": "15",
+        "number": "523740",
+        "openCodes": [],
+        "type": "empty",
+        "coords": {
+          "col": 2,
+          "row": 0
+        },
+        "size": "L",
+        "packageID": null,
+        "puzzleIDs": []
+      },
+      {
+        "id": "16",
+        "number": "592498",
+        "openCodes": [
+          "015039",
+          "500406"
+        ],
+        "type": "full",
+        "coords": {
+          "col": 2,
+          "row": 1
+        },
+        "size": "S",
+        "packageID": "8",
+        "puzzleIDs": [
+          "80"
+        ]
+      },
+      {
+        "id": "17",
+        "number": "552829",
+        "openCodes": [
+          "124946",
+          "559500"
+        ],
+        "type": "full",
+        "coords": {
+          "col": 2,
+          "row": 2
+        },
+        "size": "S",
+        "packageID": "9",
+        "puzzleIDs": [
+          "19"
+        ]
+      },
+      {
+        "id": "18",
+        "number": "677429",
+        "openCodes": [
+          "737415",
+          "625225"
+        ],
+        "type": "full",
+        "coords": {
+          "col": 2,
+          "row": 3
+        },
+        "size": "S",
+        "packageID": "10",
+        "puzzleIDs": [
+          "61"
+        ]
+      },
+      {
+        "id": "19",
+        "number": "299919",
+        "openCodes": [],
+        "type": "empty",
+        "coords": {
+          "col": 2,
+          "row": 4
+        },
+        "size": "S",
+        "packageID": null,
+        "puzzleIDs": []
+      },
+      {
+        "id": "20",
+        "number": "248209",
+        "openCodes": [
+          "169407",
+          "496769"
+        ],
+        "type": "full",
+        "coords": {
+          "col": 2,
+          "row": 5
+        },
+        "size": "S",
+        "packageID": "11",
+        "puzzleIDs": [
+          "47"
+        ]
+      },
+      {
+        "id": "21",
+        "number": "082585",
+        "openCodes": [],
+        "type": "empty",
+        "coords": {
+          "col": 2,
+          "row": 6
+        },
+        "size": "S",
+        "packageID": null,
+        "puzzleIDs": []
+      },
+      {
+        "id": "22",
+        "number": "549350",
+        "openCodes": [],
+        "type": "empty",
+        "coords": {
+          "col": 2,
+          "row": 7
+        },
+        "size": "S",
+        "packageID": null,
+        "puzzleIDs": []
+      },
+      {
+        "id": "23",
+        "number": "682416",
+        "openCodes": [
+          "924893",
+          "668452"
+        ],
+        "type": "full",
+        "coords": {
+          "col": 2,
+          "row": 8
+        },
+        "size": "S",
+        "packageID": "12",
+        "puzzleIDs": [
+          "31"
+        ]
+      },
+      {
+        "id": "24",
+        "number": "750302",
+        "openCodes": [],
+        "type": "bomb",
+        "coords": {
+          "col": 2,
+          "row": 9
+        },
+        "size": "M",
+        "packageID": null,
+        "puzzleIDs": []
+      },
+      {
+        "id": "25",
+        "number": "473427",
+        "openCodes": [],
+        "type": "empty",
+        "coords": {
+          "col": 2,
+          "row": 10
+        },
+        "size": "L",
+        "packageID": null,
+        "puzzleIDs": []
+      },
+      {
+        "id": "26",
+        "number": "664801",
+        "openCodes": [
+          "948324",
+          "011281"
+        ],
+        "type": "full",
+        "coords": {
+          "col": 3,
+          "row": 0
+        },
+        "size": "L",
+        "packageID": "13",
+        "puzzleIDs": [
+          "66",
+          "67"
+        ]
+      },
+      {
+        "id": "27",
+        "number": "562457",
+        "openCodes": [
+          "639255"
+        ],
+        "type": "full",
+        "coords": {
+          "col": 3,
+          "row": 1
+        },
+        "size": "S",
+        "packageID": "14",
+        "puzzleIDs": [
+          "5"
+        ]
+      },
+      {
+        "id": "28",
+        "number": "959335",
+        "openCodes": [
+          "922398",
+          "791030"
+        ],
+        "type": "full",
+        "coords": {
+          "col": 3,
+          "row": 2
+        },
+        "size": "S",
+        "packageID": "15",
+        "puzzleIDs": [
+          "9"
+        ]
+      },
+      {
+        "id": "29",
+        "number": "790421",
+        "openCodes": [],
+        "type": "bomb",
+        "coords": {
+          "col": 3,
+          "row": 3
+        },
+        "size": "S",
+        "packageID": null,
+        "puzzleIDs": []
+      },
+      {
+        "id": "30",
+        "number": "472862",
+        "openCodes": [],
+        "type": "empty",
+        "coords": {
+          "col": 3,
+          "row": 4
+        },
+        "size": "S",
+        "packageID": null,
+        "puzzleIDs": []
+      },
+      {
+        "id": "31",
+        "number": "083787",
+        "openCodes": [
+          "867282",
+          "000483"
+        ],
+        "type": "full",
+        "coords": {
+          "col": 3,
+          "row": 5
+        },
+        "size": "S",
+        "packageID": "16",
+        "puzzleIDs": [
+          "38"
+        ]
+      },
+      {
+        "id": "32",
+        "number": "827073",
+        "openCodes": [
+          "610282"
+        ],
+        "type": "full",
+        "coords": {
+          "col": 3,
+          "row": 6
+        },
+        "size": "S",
+        "packageID": "17",
+        "puzzleIDs": [
+          "81"
+        ]
+      },
+      {
+        "id": "33",
+        "number": "582007",
+        "openCodes": [
+          "184347",
+          "263434"
+        ],
+        "type": "full",
+        "coords": {
+          "col": 3,
+          "row": 7
+        },
+        "size": "S",
+        "packageID": "18",
+        "puzzleIDs": [
+          "24"
+        ]
+      },
+      {
+        "id": "34",
+        "number": "671929",
+        "openCodes": [
+          "945077",
+          "256868"
+        ],
+        "type": "full",
+        "coords": {
+          "col": 3,
+          "row": 8
+        },
+        "size": "S",
+        "packageID": "19",
+        "puzzleIDs": [
+          "60"
+        ]
+      },
+      {
+        "id": "35",
+        "number": "338379",
+        "openCodes": [
+          "612554"
+        ],
+        "type": "full",
+        "coords": {
+          "col": 3,
+          "row": 9
+        },
+        "size": "M",
+        "packageID": "20",
+        "puzzleIDs": [
+          "25",
+          "26"
+        ]
+      },
+      {
+        "id": "36",
+        "number": "467662",
+        "openCodes": [
+          "585227"
+        ],
+        "type": "full",
+        "coords": {
+          "col": 3,
+          "row": 10
+        },
+        "size": "L",
+        "packageID": "21",
+        "puzzleIDs": [
+          "76",
+          "77"
+        ]
+      },
+      {
+        "id": "37",
+        "number": "676683",
+        "openCodes": [],
+        "type": "bomb",
+        "coords": {
+          "col": 5,
+          "row": 0
+        },
+        "size": "L",
+        "packageID": null,
+        "puzzleIDs": []
+      },
+      {
+        "id": "38",
+        "number": "637139",
+        "openCodes": [
+          "804844",
+          "143915"
+        ],
+        "type": "full",
+        "coords": {
+          "col": 5,
+          "row": 1
+        },
+        "size": "S",
+        "packageID": "22",
+        "puzzleIDs": [
+          "40"
+        ]
+      },
+      {
+        "id": "39",
+        "number": "933570",
+        "openCodes": [
+          "523607",
+          "988073"
+        ],
+        "type": "full",
+        "coords": {
+          "col": 5,
+          "row": 2
+        },
+        "size": "S",
+        "packageID": "23",
+        "puzzleIDs": [
+          "51"
+        ]
+      },
+      {
+        "id": "40",
+        "number": "706624",
+        "openCodes": [],
+        "type": "empty",
+        "coords": {
+          "col": 5,
+          "row": 3
+        },
+        "size": "S",
+        "packageID": null,
+        "puzzleIDs": []
+      },
+      {
+        "id": "41",
+        "number": "201769",
+        "openCodes": [],
+        "type": "empty",
+        "coords": {
+          "col": 5,
+          "row": 4
+        },
+        "size": "S",
+        "packageID": null,
+        "puzzleIDs": []
+      },
+      {
+        "id": "42",
+        "number": "016078",
+        "openCodes": [],
+        "type": "bomb",
+        "coords": {
+          "col": 5,
+          "row": 5
+        },
+        "size": "S",
+        "packageID": null,
+        "puzzleIDs": []
+      },
+      {
+        "id": "43",
+        "number": "035168",
+        "openCodes": [
+          "561570"
+        ],
+        "type": "full",
+        "coords": {
+          "col": 5,
+          "row": 6
+        },
+        "size": "S",
+        "packageID": "24",
+        "puzzleIDs": [
+          "28"
+        ]
+      },
+      {
+        "id": "44",
+        "number": "949554",
+        "openCodes": [
+          "189320",
+          "509700"
+        ],
+        "type": "full",
+        "coords": {
+          "col": 5,
+          "row": 7
+        },
+        "size": "S",
+        "packageID": "25",
+        "puzzleIDs": [
+          "27"
+        ]
+      },
+      {
+        "id": "45",
+        "number": "628793",
+        "openCodes": [
+          "260096"
+        ],
+        "type": "full",
+        "coords": {
+          "col": 5,
+          "row": 8
+        },
+        "size": "S",
+        "packageID": "26",
+        "puzzleIDs": [
+          "50"
+        ]
+      },
+      {
+        "id": "46",
+        "number": "133117",
+        "openCodes": [
+          "399586",
+          "503767"
+        ],
+        "type": "full",
+        "coords": {
+          "col": 5,
+          "row": 9
+        },
+        "size": "M",
+        "packageID": "27",
+        "puzzleIDs": [
+          "70",
+          "71"
+        ]
+      },
+      {
+        "id": "47",
+        "number": "642603",
+        "openCodes": [
+          "391348"
+        ],
+        "type": "full",
+        "coords": {
+          "col": 5,
+          "row": 10
+        },
+        "size": "L",
+        "packageID": "28",
+        "puzzleIDs": [
+          "68",
+          "69"
+        ]
+      },
+      {
+        "id": "48",
+        "number": "944711",
+        "openCodes": [
+          "749880",
+          "794219"
+        ],
+        "type": "full",
+        "coords": {
+          "col": 6,
+          "row": 0
+        },
+        "size": "L",
+        "packageID": "29",
+        "puzzleIDs": [
+          "17",
+          "18"
+        ]
+      },
+      {
+        "id": "49",
+        "number": "306240",
+        "openCodes": [],
+        "type": "empty",
+        "coords": {
+          "col": 6,
+          "row": 1
+        },
+        "size": "S",
+        "packageID": null,
+        "puzzleIDs": []
+      },
+      {
+        "id": "50",
+        "number": "632694",
+        "openCodes": [],
+        "type": "empty",
+        "coords": {
+          "col": 6,
+          "row": 2
+        },
+        "size": "S",
+        "packageID": null,
+        "puzzleIDs": []
+      },
+      {
+        "id": "51",
+        "number": "013731",
+        "openCodes": [
+          "035214",
+          "208832"
+        ],
+        "type": "full",
+        "coords": {
+          "col": 6,
+          "row": 3
+        },
+        "size": "S",
+        "packageID": "30",
+        "puzzleIDs": [
+          "10"
+        ]
+      },
+      {
+        "id": "52",
+        "number": "553952",
+        "openCodes": [
+          "975571",
+          "717953"
+        ],
+        "type": "full",
+        "coords": {
+          "col": 6,
+          "row": 4
+        },
+        "size": "S",
+        "packageID": "31",
+        "puzzleIDs": [
+          "73"
+        ]
+      },
+      {
+        "id": "53",
+        "number": "719698",
+        "openCodes": [],
+        "type": "bomb",
+        "coords": {
+          "col": 6,
+          "row": 5
+        },
+        "size": "S",
+        "packageID": null,
+        "puzzleIDs": []
+      },
+      {
+        "id": "54",
+        "number": "952170",
+        "openCodes": [
+          "998851",
+          "938558"
+        ],
+        "type": "full",
+        "coords": {
+          "col": 6,
+          "row": 6
+        },
+        "size": "S",
+        "packageID": "32",
+        "puzzleIDs": [
+          "6"
+        ]
+      },
+      {
+        "id": "55",
+        "number": "995551",
+        "openCodes": [
+          "720168",
+          "514167"
+        ],
+        "type": "full",
+        "coords": {
+          "col": 6,
+          "row": 7
+        },
+        "size": "S",
+        "packageID": "33",
+        "puzzleIDs": [
+          "72"
+        ]
+      },
+      {
+        "id": "56",
+        "number": "108993",
+        "openCodes": [
+          "835980",
+          "814089"
+        ],
+        "type": "full",
+        "coords": {
+          "col": 6,
+          "row": 8
+        },
+        "size": "S",
+        "packageID": "34",
+        "puzzleIDs": [
+          "39"
+        ]
+      },
+      {
+        "id": "57",
+        "number": "464357",
+        "openCodes": [
+          "409519",
+          "301842"
+        ],
+        "type": "full",
+        "coords": {
+          "col": 6,
+          "row": 9
+        },
+        "size": "M",
+        "packageID": "35",
+        "puzzleIDs": [
+          "48",
+          "49"
+        ]
+      },
+      {
+        "id": "58",
+        "number": "304029",
+        "openCodes": [
+          "435159"
+        ],
+        "type": "full",
+        "coords": {
+          "col": 6,
+          "row": 10
+        },
+        "size": "L",
+        "packageID": "36",
+        "puzzleIDs": [
+          "13",
+          "14"
+        ]
+      },
+      {
+        "id": "59",
+        "number": "409336",
+        "openCodes": [],
+        "type": "empty",
+        "coords": {
+          "col": 7,
+          "row": 0
+        },
+        "size": "L",
+        "packageID": null,
+        "puzzleIDs": []
+      },
+      {
+        "id": "60",
+        "number": "020767",
+        "openCodes": [
+          "656464",
+          "334866"
+        ],
+        "type": "full",
+        "coords": {
+          "col": 7,
+          "row": 1
+        },
+        "size": "M",
+        "packageID": "37",
+        "puzzleIDs": [
+          "74",
+          "75"
+        ]
+      },
+      {
+        "id": "61",
+        "number": "516572",
+        "openCodes": [
+          "355620"
+        ],
+        "type": "full",
+        "coords": {
+          "col": 7,
+          "row": 2
+        },
+        "size": "M",
+        "packageID": "38",
+        "puzzleIDs": [
+          "32",
+          "33"
+        ]
+      },
+      {
+        "id": "62",
+        "number": "453224",
+        "openCodes": [
+          "893607"
+        ],
+        "type": "full",
+        "coords": {
+          "col": 7,
+          "row": 3
+        },
+        "size": "M",
+        "packageID": "39",
+        "puzzleIDs": [
+          "54",
+          "55"
+        ]
+      },
+      {
+        "id": "63",
+        "number": "358647",
+        "openCodes": [
+          "757746",
+          "784122"
+        ],
+        "type": "full",
+        "coords": {
+          "col": 7,
+          "row": 4
+        },
+        "size": "M",
+        "packageID": "40",
+        "puzzleIDs": [
+          "58",
+          "59"
+        ]
+      },
+      {
+        "id": "64",
+        "number": "574281",
+        "openCodes": [
+          "312028",
+          "263057"
+        ],
+        "type": "full",
+        "coords": {
+          "col": 7,
+          "row": 5
+        },
+        "size": "M",
+        "packageID": "41",
+        "puzzleIDs": [
+          "62",
+          "63"
+        ]
+      },
+      {
+        "id": "65",
+        "number": "131282",
+        "openCodes": [],
+        "type": "empty",
+        "coords": {
+          "col": 7,
+          "row": 6
+        },
+        "size": "L",
+        "packageID": null,
+        "puzzleIDs": []
+      },
+      {
+        "id": "66",
+        "number": "551256",
+        "openCodes": [],
+        "type": "bomb",
+        "coords": {
+          "col": 8,
+          "row": 0
+        },
+        "size": "L",
+        "packageID": null,
+        "puzzleIDs": []
+      },
+      {
+        "id": "67",
+        "number": "526374",
+        "openCodes": [
+          "426093",
+          "933489"
+        ],
+        "type": "full",
+        "coords": {
+          "col": 8,
+          "row": 1
+        },
+        "size": "M",
+        "packageID": "42",
+        "puzzleIDs": [
+          "22",
+          "23"
+        ]
+      },
+      {
+        "id": "68",
+        "number": "333749",
+        "openCodes": [
+          "076359",
+          "112462"
+        ],
+        "type": "full",
+        "coords": {
+          "col": 8,
+          "row": 2
+        },
+        "size": "M",
+        "packageID": "43",
+        "puzzleIDs": [
+          "64",
+          "65"
+        ]
+      },
+      {
+        "id": "69",
+        "number": "289409",
+        "openCodes": [],
+        "type": "empty",
+        "coords": {
+          "col": 8,
+          "row": 3
+        },
+        "size": "M",
+        "packageID": null,
+        "puzzleIDs": []
+      },
+      {
+        "id": "70",
+        "number": "999071",
+        "openCodes": [],
+        "type": "empty",
+        "coords": {
+          "col": 8,
+          "row": 4
+        },
+        "size": "M",
+        "packageID": null,
+        "puzzleIDs": []
+      },
+      {
+        "id": "71",
+        "number": "056257",
+        "openCodes": [
+          "503260",
+          "564279"
+        ],
+        "type": "full",
+        "coords": {
+          "col": 8,
+          "row": 5
+        },
+        "size": "M",
+        "packageID": "44",
+        "puzzleIDs": [
+          "29",
+          "30"
+        ]
+      },
+      {
+        "id": "72",
+        "number": "598540",
+        "openCodes": [
+          "069258",
+          "217558"
+        ],
+        "type": "full",
+        "coords": {
+          "col": 8,
+          "row": 6
+        },
+        "size": "L",
+        "packageID": "45",
+        "puzzleIDs": [
+          "41",
+          "42"
+        ]
+      },
+      {
+        "id": "73",
+        "number": "371319",
+        "openCodes": [
+          "767992",
+          "716809"
+        ],
+        "type": "full",
+        "coords": {
+          "col": 9,
+          "row": 0
+        },
+        "size": "L",
+        "packageID": "46",
+        "puzzleIDs": [
+          "15",
+          "16"
+        ]
+      },
+      {
+        "id": "74",
+        "number": "651989",
+        "openCodes": [
+          "305562"
+        ],
+        "type": "full",
+        "coords": {
+          "col": 9,
+          "row": 1
+        },
+        "size": "M",
+        "packageID": "47",
+        "puzzleIDs": [
+          "45",
+          "46"
+        ]
+      },
+      {
+        "id": "75",
+        "number": "365110",
+        "openCodes": [
+          "372073"
+        ],
+        "type": "full",
+        "coords": {
+          "col": 9,
+          "row": 2
+        },
+        "size": "M",
+        "packageID": "48",
+        "puzzleIDs": [
+          "1",
+          "2"
+        ]
+      },
+      {
+        "id": "76",
+        "number": "283381",
+        "openCodes": [
+          "450134"
+        ],
+        "type": "full",
+        "coords": {
+          "col": 9,
+          "row": 3
+        },
+        "size": "M",
+        "packageID": "49",
+        "puzzleIDs": [
+          "3",
+          "4"
+        ]
+      },
+      {
+        "id": "77",
+        "number": "239001",
+        "openCodes": [
+          "640271"
+        ],
+        "type": "full",
+        "coords": {
+          "col": 9,
+          "row": 4
+        },
+        "size": "M",
+        "packageID": "50",
+        "puzzleIDs": [
+          "78",
+          "79"
+        ]
+      },
+      {
+        "id": "78",
+        "number": "296025",
+        "openCodes": [],
+        "type": "empty",
+        "coords": {
+          "col": 9,
+          "row": 5
+        },
+        "size": "M",
+        "packageID": null,
+        "puzzleIDs": []
+      },
+      {
+        "id": "79",
+        "number": "601681",
+        "openCodes": [
+          "934815",
+          "858166"
+        ],
+        "type": "full",
+        "coords": {
+          "col": 9,
+          "row": 6
+        },
+        "size": "L",
+        "packageID": "51",
+        "puzzleIDs": [
+          "34",
+          "35"
+        ]
+      }
+    ],
+    "puzzles": [
+      {
+        "id": "1",
+        "difficulty": "hard",
+        "prompt": "TEST PUZZLE HARD 2",
+        "hint": "hard puzzle 2 hint",
+        "solution": "450134"
+      },
+      {
+        "id": "2",
+        "difficulty": "hard",
+        "prompt": "TEST PUZZLE HARD 1",
+        "hint": "hard puzzle 1 hint",
+        "solution": "503260"
+      },
+      {
+        "id": "3",
+        "difficulty": "hard",
+        "prompt": "TEST PUZZLE HARD 2",
+        "hint": "hard puzzle 2 hint",
+        "solution": "639255"
+      },
+      {
+        "id": "4",
+        "difficulty": "hard",
+        "prompt": "TEST PUZZLE HARD 2",
+        "hint": "hard puzzle 2 hint",
+        "solution": "656464"
+      },
+      {
+        "id": "5",
+        "difficulty": "hard",
+        "prompt": "TEST PUZZLE HARD 1",
+        "hint": "hard puzzle 1 hint",
+        "solution": "998851"
+      },
+      {
+        "id": "6",
+        "difficulty": "hard",
+        "prompt": "TEST PUZZLE HARD 2",
+        "hint": "hard puzzle 2 hint",
+        "solution": "766481"
+      },
+      {
+        "id": "7",
+        "difficulty": "hard",
+        "prompt": "TEST PUZZLE HARD 2",
+        "hint": "hard puzzle 2 hint",
+        "solution": "922398"
+      },
+      {
+        "id": "8",
+        "difficulty": "hard",
+        "prompt": "TEST PUZZLE HARD 2",
+        "hint": "hard puzzle 2 hint",
+        "solution": "835980"
+      },
+      {
+        "id": "9",
+        "difficulty": "hard",
+        "prompt": "TEST PUZZLE HARD 1",
+        "hint": "hard puzzle 1 hint",
+        "solution": "035214"
+      },
+      {
+        "id": "10",
+        "difficulty": "hard",
+        "prompt": "TEST PUZZLE HARD 2",
+        "hint": "hard puzzle 2 hint",
+        "solution": "517170"
+      },
+      {
+        "id": "11",
+        "difficulty": "hard",
+        "prompt": "TEST PUZZLE HARD 2",
+        "hint": "hard puzzle 2 hint",
+        "solution": "435159"
+      },
+      {
+        "id": "12",
+        "difficulty": "hard",
+        "prompt": "TEST PUZZLE HARD 2",
+        "hint": "hard puzzle 2 hint",
+        "solution": "069258"
+      },
+      {
+        "id": "13",
+        "difficulty": "hard",
+        "prompt": "TEST PUZZLE HARD 1",
+        "hint": "hard puzzle 1 hint",
+        "solution": "767992"
+      },
+      {
+        "id": "14",
+        "difficulty": "hard",
+        "prompt": "TEST PUZZLE HARD 2",
+        "hint": "hard puzzle 2 hint",
+        "solution": "749880"
+      },
+      {
+        "id": "15",
+        "difficulty": "hard",
+        "prompt": "TEST PUZZLE HARD 2",
+        "hint": "hard puzzle 2 hint",
+        "solution": "794219"
+      },
+      {
+        "id": "16",
+        "difficulty": "hard",
+        "prompt": "TEST PUZZLE HARD 1",
+        "hint": "hard puzzle 1 hint",
+        "solution": "208832"
+      },
+      {
+        "id": "17",
+        "difficulty": "hard",
+        "prompt": "TEST PUZZLE HARD 1",
+        "hint": "hard puzzle 1 hint",
+        "solution": "124946"
+      },
+      {
+        "id": "18",
+        "difficulty": "hard",
+        "prompt": "TEST PUZZLE HARD 1",
+        "hint": "hard puzzle 1 hint",
+        "solution": "426093"
+      },
+      {
+        "id": "19",
+        "difficulty": "hard",
+        "prompt": "TEST PUZZLE HARD 1",
+        "hint": "hard puzzle 1 hint",
+        "solution": "342346"
+      },
+      {
+        "id": "20",
+        "difficulty": "hard",
+        "prompt": "TEST PUZZLE HARD 2",
+        "hint": "hard puzzle 2 hint",
+        "solution": "933489"
+      },
+      {
+        "id": "21",
+        "difficulty": "hard",
+        "prompt": "TEST PUZZLE HARD 1",
+        "hint": "hard puzzle 1 hint",
+        "solution": "716809"
+      },
+      {
+        "id": "22",
+        "difficulty": "hard",
+        "prompt": "TEST PUZZLE HARD 1",
+        "hint": "hard puzzle 1 hint",
+        "solution": "184347"
+      },
+      {
+        "id": "23",
+        "difficulty": "hard",
+        "prompt": "TEST PUZZLE HARD 1",
+        "hint": "hard puzzle 1 hint",
+        "solution": "559500"
+      },
+      {
+        "id": "24",
+        "difficulty": "hard",
+        "prompt": "TEST PUZZLE HARD 2",
+        "hint": "hard puzzle 2 hint",
+        "solution": "612554"
+      },
+      {
+        "id": "25",
+        "difficulty": "hard",
+        "prompt": "TEST PUZZLE HARD 1",
+        "hint": "hard puzzle 1 hint",
+        "solution": "189320"
+      },
+      {
+        "id": "26",
+        "difficulty": "hard",
+        "prompt": "TEST PUZZLE HARD 1",
+        "hint": "hard puzzle 1 hint",
+        "solution": "169407"
+      },
+      {
+        "id": "27",
+        "difficulty": "hard",
+        "prompt": "TEST PUZZLE HARD 1",
+        "hint": "hard puzzle 1 hint",
+        "solution": "561570"
+      },
+      {
+        "id": "28",
+        "difficulty": "hard",
+        "prompt": "TEST PUZZLE HARD 2",
+        "hint": "hard puzzle 2 hint",
+        "solution": "564279"
+      },
+      {
+        "id": "29",
+        "difficulty": "hard",
+        "prompt": "TEST PUZZLE HARD 2",
+        "hint": "hard puzzle 2 hint",
+        "solution": "924893"
+      },
+      {
+        "id": "30",
+        "difficulty": "hard",
+        "prompt": "TEST PUZZLE HARD 1",
+        "hint": "hard puzzle 1 hint",
+        "solution": "509700"
+      },
+      {
+        "id": "31",
+        "difficulty": "hard",
+        "prompt": "TEST PUZZLE HARD 1",
+        "hint": "hard puzzle 1 hint",
+        "solution": "355620"
+      },
+      {
+        "id": "32",
+        "difficulty": "hard",
+        "prompt": "TEST PUZZLE HARD 2",
+        "hint": "hard puzzle 2 hint",
+        "solution": "934815"
+      },
+      {
+        "id": "33",
+        "difficulty": "hard",
+        "prompt": "TEST PUZZLE HARD 2",
+        "hint": "hard puzzle 2 hint",
+        "solution": "263434"
+      },
+      {
+        "id": "34",
+        "difficulty": "hard",
+        "prompt": "TEST PUZZLE HARD 1",
+        "hint": "hard puzzle 1 hint",
+        "solution": "126200"
+      },
+      {
+        "id": "35",
+        "difficulty": "hard",
+        "prompt": "TEST PUZZLE HARD 1",
+        "hint": "hard puzzle 1 hint",
+        "solution": "804844"
+      },
+      {
+        "id": "36",
+        "difficulty": "hard",
+        "prompt": "TEST PUZZLE HARD 1",
+        "hint": "hard puzzle 1 hint",
+        "solution": "867282"
+      },
+      {
+        "id": "37",
+        "difficulty": "hard",
+        "prompt": "TEST PUZZLE HARD 2",
+        "hint": "hard puzzle 2 hint",
+        "solution": "523607"
+      },
+      {
+        "id": "38",
+        "difficulty": "hard",
+        "prompt": "TEST PUZZLE HARD 1",
+        "hint": "hard puzzle 1 hint",
+        "solution": "814089"
+      },
+      {
+        "id": "39",
+        "difficulty": "hard",
+        "prompt": "TEST PUZZLE HARD 1",
+        "hint": "hard puzzle 1 hint",
+        "solution": "143915"
+      },
+      {
+        "id": "40",
+        "difficulty": "hard",
+        "prompt": "TEST PUZZLE HARD 2",
+        "hint": "hard puzzle 2 hint",
+        "solution": "217558"
+      },
+      {
+        "id": "41",
+        "difficulty": "hard",
+        "prompt": "TEST PUZZLE HARD 1",
+        "hint": "hard puzzle 1 hint",
+        "solution": "580925"
+      },
+      {
+        "id": "42",
+        "difficulty": "hard",
+        "prompt": "TEST PUZZLE HARD 2",
+        "hint": "hard puzzle 2 hint",
+        "solution": "000483"
+      },
+      {
+        "id": "43",
+        "difficulty": "hard",
+        "prompt": "TEST PUZZLE HARD 2",
+        "hint": "hard puzzle 2 hint",
+        "solution": "305562"
+      },
+      {
+        "id": "44",
+        "difficulty": "hard",
+        "prompt": "TEST PUZZLE HARD 1",
+        "hint": "hard puzzle 1 hint",
+        "solution": "791030"
+      },
+      {
+        "id": "45",
+        "difficulty": "hard",
+        "prompt": "TEST PUZZLE HARD 1",
+        "hint": "hard puzzle 1 hint",
+        "solution": "496769"
+      },
+      {
+        "id": "46",
+        "difficulty": "hard",
+        "prompt": "TEST PUZZLE HARD 2",
+        "hint": "hard puzzle 2 hint",
+        "solution": "737415"
+      },
+      {
+        "id": "47",
+        "difficulty": "hard",
+        "prompt": "TEST PUZZLE HARD 2",
+        "hint": "hard puzzle 2 hint",
+        "solution": "409519"
+      },
+      {
+        "id": "48",
+        "difficulty": "hard",
+        "prompt": "TEST PUZZLE HARD 1",
+        "hint": "hard puzzle 1 hint",
+        "solution": "260096"
+      },
+      {
+        "id": "49",
+        "difficulty": "hard",
+        "prompt": "TEST PUZZLE HARD 1",
+        "hint": "hard puzzle 1 hint",
+        "solution": "757746"
+      },
+      {
+        "id": "50",
+        "difficulty": "hard",
+        "prompt": "TEST PUZZLE HARD 2",
+        "hint": "hard puzzle 2 hint",
+        "solution": "988073"
+      },
+      {
+        "id": "51",
+        "difficulty": "hard",
+        "prompt": "TEST PUZZLE HARD 2",
+        "hint": "hard puzzle 2 hint",
+        "solution": "881421"
+      },
+      {
+        "id": "52",
+        "difficulty": "hard",
+        "prompt": "TEST PUZZLE HARD 1",
+        "hint": "hard puzzle 1 hint",
+        "solution": "893607"
+      },
+      {
+        "id": "53",
+        "difficulty": "hard",
+        "prompt": "TEST PUZZLE HARD 2",
+        "hint": "hard puzzle 2 hint",
+        "solution": "312028"
+      },
+      {
+        "id": "54",
+        "difficulty": "hard",
+        "prompt": "TEST PUZZLE HARD 2",
+        "hint": "hard puzzle 2 hint",
+        "solution": "944359"
+      },
+      {
+        "id": "55",
+        "difficulty": "hard",
+        "prompt": "TEST PUZZLE HARD 2",
+        "hint": "hard puzzle 2 hint",
+        "solution": "301842"
+      },
+      {
+        "id": "56",
+        "difficulty": "hard",
+        "prompt": "TEST PUZZLE HARD 1",
+        "hint": "hard puzzle 1 hint",
+        "solution": "784122"
+      },
+      {
+        "id": "57",
+        "difficulty": "hard",
+        "prompt": "TEST PUZZLE HARD 1",
+        "hint": "hard puzzle 1 hint",
+        "solution": "945077"
+      },
+      {
+        "id": "58",
+        "difficulty": "hard",
+        "prompt": "TEST PUZZLE HARD 1",
+        "hint": "hard puzzle 1 hint",
+        "solution": "256868"
+      },
+      {
+        "id": "59",
+        "difficulty": "hard",
+        "prompt": "TEST PUZZLE HARD 1",
+        "hint": "hard puzzle 1 hint",
+        "solution": "076359"
+      },
+      {
+        "id": "60",
+        "difficulty": "hard",
+        "prompt": "TEST PUZZLE HARD 2",
+        "hint": "hard puzzle 2 hint",
+        "solution": "625225"
+      },
+      {
+        "id": "61",
+        "difficulty": "hard",
+        "prompt": "TEST PUZZLE HARD 1",
+        "hint": "hard puzzle 1 hint",
+        "solution": "263057"
+      },
+      {
+        "id": "62",
+        "difficulty": "hard",
+        "prompt": "TEST PUZZLE HARD 1",
+        "hint": "hard puzzle 1 hint",
+        "solution": "112462"
+      },
+      {
+        "id": "63",
+        "difficulty": "hard",
+        "prompt": "TEST PUZZLE HARD 1",
+        "hint": "hard puzzle 1 hint",
+        "solution": "399586"
+      },
+      {
+        "id": "64",
+        "difficulty": "hard",
+        "prompt": "TEST PUZZLE HARD 1",
+        "hint": "hard puzzle 1 hint",
+        "solution": "948324"
+      },
+      {
+        "id": "65",
+        "difficulty": "hard",
+        "prompt": "TEST PUZZLE HARD 2",
+        "hint": "hard puzzle 2 hint",
+        "solution": "975571"
+      },
+      {
+        "id": "66",
+        "difficulty": "hard",
+        "prompt": "TEST PUZZLE HARD 1",
+        "hint": "hard puzzle 1 hint",
+        "solution": "391348"
+      },
+      {
+        "id": "67",
+        "difficulty": "hard",
+        "prompt": "TEST PUZZLE HARD 2",
+        "hint": "hard puzzle 2 hint",
+        "solution": "668452"
+      },
+      {
+        "id": "68",
+        "difficulty": "hard",
+        "prompt": "TEST PUZZLE HARD 1",
+        "hint": "hard puzzle 1 hint",
+        "solution": "503767"
+      },
+      {
+        "id": "69",
+        "difficulty": "hard",
+        "prompt": "TEST PUZZLE HARD 1",
+        "hint": "hard puzzle 1 hint",
+        "solution": "720168"
+      },
+      {
+        "id": "70",
+        "difficulty": "hard",
+        "prompt": "TEST PUZZLE HARD 1",
+        "hint": "hard puzzle 1 hint",
+        "solution": "514167"
+      },
+      {
+        "id": "71",
+        "difficulty": "hard",
+        "prompt": "TEST PUZZLE HARD 2",
+        "hint": "hard puzzle 2 hint",
+        "solution": "011281"
+      },
+      {
+        "id": "72",
+        "difficulty": "hard",
+        "prompt": "TEST PUZZLE HARD 1",
+        "hint": "hard puzzle 1 hint",
+        "solution": "717953"
+      },
+      {
+        "id": "73",
+        "difficulty": "hard",
+        "prompt": "TEST PUZZLE HARD 2",
+        "hint": "hard puzzle 2 hint",
+        "solution": "334866"
+      },
+      {
+        "id": "74",
+        "difficulty": "hard",
+        "prompt": "TEST PUZZLE HARD 2",
+        "hint": "hard puzzle 2 hint",
+        "solution": "585227"
+      },
+      {
+        "id": "75",
+        "difficulty": "hard",
+        "prompt": "TEST PUZZLE HARD 1",
+        "hint": "hard puzzle 1 hint",
+        "solution": "015039"
+      },
+      {
+        "id": "76",
+        "difficulty": "hard",
+        "prompt": "TEST PUZZLE HARD 2",
+        "hint": "hard puzzle 2 hint",
+        "solution": "640271"
+      },
+      {
+        "id": "77",
+        "difficulty": "hard",
+        "prompt": "TEST PUZZLE HARD 2",
+        "hint": "hard puzzle 2 hint",
+        "solution": "858166"
+      },
+      {
+        "id": "78",
+        "difficulty": "hard",
+        "prompt": "TEST PUZZLE HARD 2",
+        "hint": "hard puzzle 2 hint",
+        "solution": "500406"
+      },
+      {
+        "id": "79",
+        "difficulty": "hard",
+        "prompt": "TEST PUZZLE HARD 2",
+        "hint": "hard puzzle 2 hint",
+        "solution": "938558"
+      },
+      {
+        "id": "80",
+        "difficulty": "hard",
+        "prompt": "TEST PUZZLE HARD 1",
+        "hint": "hard puzzle 1 hint",
+        "solution": "610282"
+      },
+      {
+        "id": "81",
+        "difficulty": "hard",
+        "prompt": "TEST PUZZLE HARD 1",
+        "hint": "hard puzzle 1 hint",
+        "solution": "372073"
+      }
+    ],
+    "packages": [
+      {
+        "id": "1",
+        "size": "L",
+        "shape": "box",
+        "weight": 21.5,
+        "material": "bubblewrap",
+        "tapeColor": "brown",
+        "fragile": true,
+        "thisSideUp": false,
+        "keepDry": false,
+        "courierRegion": "G18",
+        "destination": "PL/KRK4",
+        "COD": 0,
+        "PWW": false,
+        "sender": "Trans-Pol",
+        "recipient": "LOD449",
+        "recipientAddressLine1": "Leśna 63",
+        "recipientAddressLine2": "95-196 Łódź",
+        "phoneNumber": "654648153",
+        "number": "52302183016762638443",
+        "suffix": "9545",
+        "barcode": "6127381614",
+        "squareCode": "1068760823",
+        "remarks": null,
+        "refNumber": "47986",
+        "lootIds": [
+          "I5"
+        ]
+      },
+      {
+        "id": "2",
+        "size": "L",
+        "shape": "bag",
+        "weight": 14.3,
+        "material": "cardboard-grey",
+        "tapeColor": "transparent",
+        "fragile": false,
+        "thisSideUp": false,
+        "keepDry": true,
+        "courierRegion": "G12",
+        "destination": "PL/GD3",
+        "COD": 0,
+        "PWW": false,
+        "sender": "Apex Logistics",
+        "recipient": "GDY68M",
+        "recipientAddressLine1": "Klonowa 115",
+        "recipientAddressLine2": "64-244 Warszawa",
+        "phoneNumber": "654589453",
+        "number": "52302680243799228443",
+        "suffix": "9085",
+        "barcode": "6128010114",
+        "squareCode": "1062583223",
+        "remarks": "oversize",
+        "refNumber": "73732",
+        "lootIds": [
+          "I6"
+        ]
+      },
+      {
+        "id": "3",
+        "size": "L",
+        "shape": "bag",
+        "weight": 15.2,
+        "material": "cardboard-brown",
+        "tapeColor": "transparent",
+        "fragile": true,
+        "thisSideUp": true,
+        "keepDry": false,
+        "courierRegion": "G12",
+        "destination": "PL/KRK4",
+        "COD": 0,
+        "PWW": false,
+        "sender": "Trans-Pol",
+        "recipient": "HGH923",
+        "recipientAddressLine1": "Zakole 64",
+        "recipientAddressLine2": "39-913 Kraków",
+        "phoneNumber": "654551353",
+        "number": "52302514765476488443",
+        "suffix": "9445",
+        "barcode": "6122558714",
+        "squareCode": "1065209823",
+        "remarks": null,
+        "refNumber": "87340",
+        "lootIds": [
+          "I7"
+        ]
+      },
+      {
+        "id": "4",
+        "size": "M",
+        "shape": "box",
+        "weight": 13.2,
+        "material": "stretchfilm",
+        "tapeColor": "white",
+        "fragile": true,
+        "thisSideUp": true,
+        "keepDry": true,
+        "courierRegion": "G12",
+        "destination": "PL/POZ2",
+        "COD": 0,
+        "PWW": false,
+        "sender": "Firma Żydzik-Gas",
+        "recipient": "HGH923",
+        "recipientAddressLine1": "Klonowa 84",
+        "recipientAddressLine2": "58-904 Lublin",
+        "phoneNumber": "654191453",
+        "number": "52302915316500988443",
+        "suffix": "9525",
+        "barcode": "6129462514",
+        "squareCode": "1068723123",
+        "remarks": null,
+        "refNumber": "83615",
+        "lootIds": [
+          "I8"
+        ]
+      },
+      {
+        "id": "5",
+        "size": "M",
+        "shape": "tube",
+        "weight": 12.6,
+        "material": "cardboard-brown",
+        "tapeColor": "yellow",
+        "fragile": false,
+        "thisSideUp": false,
+        "keepDry": false,
+        "courierRegion": "G09",
+        "destination": "PL/KRK4",
+        "COD": 0,
+        "PWW": false,
+        "sender": "EuroPack S.A.",
+        "recipient": "KRK118",
+        "recipientAddressLine1": "Zakole 53",
+        "recipientAddressLine2": "83-962 Poznań",
+        "phoneNumber": "654267153",
+        "number": "52302323988887138443",
+        "suffix": "9015",
+        "barcode": "6123989314",
+        "squareCode": "1062727323",
+        "remarks": null,
+        "refNumber": "42938",
+        "lootIds": [
+          "I9"
+        ]
+      },
+      {
+        "id": "6",
+        "size": "M",
+        "shape": "box",
+        "weight": 13.3,
+        "material": "cardboard-brown",
+        "tapeColor": "white",
+        "fragile": false,
+        "thisSideUp": true,
+        "keepDry": false,
+        "courierRegion": "G27",
+        "destination": "PL/KRK4",
+        "COD": 0,
+        "PWW": false,
+        "sender": "Firma Żydzik-Gas",
+        "recipient": "POZ571",
+        "recipientAddressLine1": "Łączna 29",
+        "recipientAddressLine2": "37-202 Gdynia",
+        "phoneNumber": "654452853",
+        "number": "52302622655476918443",
+        "suffix": "9755",
+        "barcode": "6122245814",
+        "squareCode": "1065370623",
+        "remarks": "oversize",
+        "refNumber": "17731",
+        "lootIds": []
+      },
+      {
+        "id": "7",
+        "size": "L",
+        "shape": "tube",
+        "weight": 25.2,
+        "material": "plastic",
+        "tapeColor": "yellow",
+        "fragile": false,
+        "thisSideUp": false,
+        "keepDry": false,
+        "courierRegion": "G18",
+        "destination": "PL/KRK4",
+        "COD": 0,
+        "PWW": false,
+        "sender": "Apex Logistics",
+        "recipient": "LOD449",
+        "recipientAddressLine1": "Letnia 100",
+        "recipientAddressLine2": "26-892 Poznań",
+        "phoneNumber": "654055453",
+        "number": "52302192516889118443",
+        "suffix": "9695",
+        "barcode": "6120520614",
+        "squareCode": "1069894023",
+        "remarks": "priority",
+        "refNumber": "76932",
+        "lootIds": [
+          "I10"
+        ]
+      },
+      {
+        "id": "8",
+        "size": "S",
+        "shape": "box",
+        "weight": 4.5,
+        "material": "cardboard-grey",
+        "tapeColor": "transparent",
+        "fragile": false,
+        "thisSideUp": true,
+        "keepDry": true,
+        "courierRegion": "G23",
+        "destination": "PL/POZ2",
+        "COD": 874.92,
+        "PWW": true,
+        "sender": "Baltic Freight",
+        "recipient": "WAW333",
+        "recipientAddressLine1": "Letnia 58",
+        "recipientAddressLine2": "99-702 Warszawa",
+        "phoneNumber": "654968553",
+        "number": "52302144971597938443",
+        "suffix": "9465",
+        "barcode": "6125224414",
+        "squareCode": "1064060223",
+        "remarks": null,
+        "refNumber": "25455",
+        "lootIds": [
+          "I11"
+        ]
+      },
+      {
+        "id": "9",
+        "size": "S",
+        "shape": "bag",
+        "weight": 7.4,
+        "material": "cardboard-brown",
+        "tapeColor": "brown",
+        "fragile": false,
+        "thisSideUp": true,
+        "keepDry": true,
+        "courierRegion": "G18",
+        "destination": "PL/KRK4",
+        "COD": 0,
+        "PWW": true,
+        "sender": "Firma Żydzik-Gas",
+        "recipient": "KRK118",
+        "recipientAddressLine1": "Cwertyka 66",
+        "recipientAddressLine2": "75-719 Poznań",
+        "phoneNumber": "654237753",
+        "number": "52302207059861658443",
+        "suffix": "9235",
+        "barcode": "6124019114",
+        "squareCode": "1065859423",
+        "remarks": "oversize",
+        "refNumber": "75808",
+        "lootIds": [
+          "I12"
+        ]
+      },
+      {
+        "id": "10",
+        "size": "S",
+        "shape": "bag",
+        "weight": 5.1,
+        "material": "bubblewrap",
+        "tapeColor": "brown",
+        "fragile": false,
+        "thisSideUp": true,
+        "keepDry": true,
+        "courierRegion": "G27",
+        "destination": "PL/KRK4",
+        "COD": 0,
+        "PWW": false,
+        "sender": "EuroPack S.A.",
+        "recipient": "LOD449",
+        "recipientAddressLine1": "Zakole 14",
+        "recipientAddressLine2": "98-241 Lublin",
+        "phoneNumber": "654247953",
+        "number": "52302137524968478443",
+        "suffix": "9195",
+        "barcode": "6124872514",
+        "squareCode": "1066765223",
+        "remarks": "priority",
+        "refNumber": "97052",
+        "lootIds": [
+          "I13"
+        ]
+      },
+      {
+        "id": "11",
+        "size": "S",
+        "shape": "box",
+        "weight": 3.1,
+        "material": "stretchfilm",
+        "tapeColor": "transparent",
+        "fragile": true,
+        "thisSideUp": false,
+        "keepDry": false,
+        "courierRegion": "G18",
+        "destination": "PL/KRK4",
+        "COD": 431.76,
+        "PWW": false,
+        "sender": "EuroPack S.A.",
+        "recipient": "POZ571",
+        "recipientAddressLine1": "Łączna 80",
+        "recipientAddressLine2": "57-126 Gdynia",
+        "phoneNumber": "654698753",
+        "number": "52302197263866188443",
+        "suffix": "9965",
+        "barcode": "6127683114",
+        "squareCode": "1068704223",
+        "remarks": "fragile",
+        "refNumber": "81391",
+        "lootIds": [
+          "I14"
+        ]
+      },
+      {
+        "id": "12",
+        "size": "S",
+        "shape": "envelope",
+        "weight": 7.2,
+        "material": "plastic",
+        "tapeColor": "white",
+        "fragile": false,
+        "thisSideUp": false,
+        "keepDry": false,
+        "courierRegion": "G18",
+        "destination": "PL/KRK4",
+        "COD": 0,
+        "PWW": false,
+        "sender": "Baltic Freight",
+        "recipient": "WAW333",
+        "recipientAddressLine1": "Klonowa 44",
+        "recipientAddressLine2": "42-522 Kraków",
+        "phoneNumber": "654163853",
+        "number": "52302691107401128443",
+        "suffix": "9975",
+        "barcode": "6128810014",
+        "squareCode": "1060889923",
+        "remarks": "priority",
+        "refNumber": "80248",
+        "lootIds": [
+          "I15"
+        ]
+      },
+      {
+        "id": "13",
+        "size": "L",
+        "shape": "envelope",
+        "weight": 26.1,
+        "material": "cardboard-grey",
+        "tapeColor": "transparent",
+        "fragile": false,
+        "thisSideUp": false,
+        "keepDry": false,
+        "courierRegion": "G12",
+        "destination": "PL/KRK4",
+        "COD": 0,
+        "PWW": false,
+        "sender": "EuroPack S.A.",
+        "recipient": "WAW333",
+        "recipientAddressLine1": "Cwertyka 80",
+        "recipientAddressLine2": "30-966 Gdynia",
+        "phoneNumber": "654880353",
+        "number": "52302979950854768443",
+        "suffix": "9985",
+        "barcode": "6121601414",
+        "squareCode": "1065224423",
+        "remarks": "oversize",
+        "refNumber": "10903",
+        "lootIds": [
+          "I16"
+        ]
+      },
+      {
+        "id": "14",
+        "size": "S",
+        "shape": "box",
+        "weight": 1.7,
+        "material": "cardboard-brown",
+        "tapeColor": "transparent",
+        "fragile": true,
+        "thisSideUp": false,
+        "keepDry": true,
+        "courierRegion": "G27",
+        "destination": "PL/LOD5",
+        "COD": 0,
+        "PWW": false,
+        "sender": "EuroPack S.A.",
+        "recipient": "GDY68M",
+        "recipientAddressLine1": "Leśna 22",
+        "recipientAddressLine2": "66-535 Kraków",
+        "phoneNumber": "654415853",
+        "number": "52302732243797958443",
+        "suffix": "9345",
+        "barcode": "6124143214",
+        "squareCode": "1066172923",
+        "remarks": null,
+        "refNumber": "31049",
+        "lootIds": [
+          "I1"
+        ]
+      },
+      {
+        "id": "15",
+        "size": "S",
+        "shape": "envelope",
+        "weight": 6.5,
+        "material": "plastic",
+        "tapeColor": "transparent",
+        "fragile": false,
+        "thisSideUp": false,
+        "keepDry": false,
+        "courierRegion": "G18",
+        "destination": "PL/WAW1",
+        "COD": 0,
+        "PWW": false,
+        "sender": "Trans-Pol",
+        "recipient": "WAW333",
+        "recipientAddressLine1": "Leśna 70",
+        "recipientAddressLine2": "40-150 Łódź",
+        "phoneNumber": "654735753",
+        "number": "52302484174078028443",
+        "suffix": "9935",
+        "barcode": "6124948514",
+        "squareCode": "1066636723",
+        "remarks": null,
+        "refNumber": "82957",
+        "lootIds": [
+          "I17"
+        ]
+      },
+      {
+        "id": "16",
+        "size": "S",
+        "shape": "envelope",
+        "weight": 5.4,
+        "material": "stretchfilm",
+        "tapeColor": "transparent",
+        "fragile": false,
+        "thisSideUp": false,
+        "keepDry": false,
+        "courierRegion": "G27",
+        "destination": "PL/LOD5",
+        "COD": 0,
+        "PWW": false,
+        "sender": "Baltic Freight",
+        "recipient": "HGH923",
+        "recipientAddressLine1": "Zakole 32",
+        "recipientAddressLine2": "68-659 Lublin",
+        "phoneNumber": "654282653",
+        "number": "52302578259931038443",
+        "suffix": "9035",
+        "barcode": "6123081714",
+        "squareCode": "1061182023",
+        "remarks": null,
+        "refNumber": "96226",
+        "lootIds": [
+          "I18"
+        ]
+      },
+      {
+        "id": "17",
+        "size": "S",
+        "shape": "box",
+        "weight": 3.5,
+        "material": "cardboard-grey",
+        "tapeColor": "yellow",
+        "fragile": false,
+        "thisSideUp": true,
+        "keepDry": true,
+        "courierRegion": "G12",
+        "destination": "PL/LOD5",
+        "COD": 0,
+        "PWW": false,
+        "sender": "Trans-Pol",
+        "recipient": "WAW333",
+        "recipientAddressLine1": "Zakole 117",
+        "recipientAddressLine2": "93-256 Lublin",
+        "phoneNumber": "654188153",
+        "number": "52302033057342928443",
+        "suffix": "9395",
+        "barcode": "6124090214",
+        "squareCode": "1068148123",
+        "remarks": null,
+        "refNumber": "56923",
+        "lootIds": [
+          "I19"
+        ]
+      },
+      {
+        "id": "18",
+        "size": "S",
+        "shape": "envelope",
+        "weight": 6.8,
+        "material": "stretchfilm",
+        "tapeColor": "transparent",
+        "fragile": false,
+        "thisSideUp": false,
+        "keepDry": false,
+        "courierRegion": "G12",
+        "destination": "PL/GD3",
+        "COD": 0,
+        "PWW": false,
+        "sender": "Trans-Pol",
+        "recipient": "LOD449",
+        "recipientAddressLine1": "Letnia 65",
+        "recipientAddressLine2": "33-287 Łódź",
+        "phoneNumber": "654760753",
+        "number": "52302200424625738443",
+        "suffix": "9915",
+        "barcode": "6129547614",
+        "squareCode": "1060539423",
+        "remarks": null,
+        "refNumber": "57120",
+        "lootIds": [
+          "I20"
+        ]
+      },
+      {
+        "id": "19",
+        "size": "S",
+        "shape": "box",
+        "weight": 6.1,
+        "material": "cardboard-grey",
+        "tapeColor": "transparent",
+        "fragile": false,
+        "thisSideUp": true,
+        "keepDry": false,
+        "courierRegion": "G18",
+        "destination": "PL/WAW1",
+        "COD": 0,
+        "PWW": true,
+        "sender": "EuroPack S.A.",
+        "recipient": "POZ571",
+        "recipientAddressLine1": "Zakole 18",
+        "recipientAddressLine2": "56-481 Warszawa",
+        "phoneNumber": "654790753",
+        "number": "52302486926257448443",
+        "suffix": "9535",
+        "barcode": "6126368214",
+        "squareCode": "1060058023",
+        "remarks": "priority",
+        "refNumber": "67243",
+        "lootIds": [
+          "I21"
+        ]
+      },
+      {
+        "id": "20",
+        "size": "M",
+        "shape": "tube",
+        "weight": 8,
+        "material": "cardboard-brown",
+        "tapeColor": "transparent",
+        "fragile": true,
+        "thisSideUp": false,
+        "keepDry": false,
+        "courierRegion": "G12",
+        "destination": "PL/GD3",
+        "COD": 0,
+        "PWW": true,
+        "sender": "Trans-Pol",
+        "recipient": "WAW333",
+        "recipientAddressLine1": "Północna 67",
+        "recipientAddressLine2": "30-433 Warszawa",
+        "phoneNumber": "654838153",
+        "number": "52302439709694298443",
+        "suffix": "9475",
+        "barcode": "6121000914",
+        "squareCode": "1063715323",
+        "remarks": "oversize",
+        "refNumber": "29528",
+        "lootIds": [
+          "I22"
+        ]
+      },
+      {
+        "id": "21",
+        "size": "L",
+        "shape": "box",
+        "weight": 27.5,
+        "material": "stretchfilm",
+        "tapeColor": "white",
+        "fragile": false,
+        "thisSideUp": false,
+        "keepDry": false,
+        "courierRegion": "G18",
+        "destination": "PL/KRK4",
+        "COD": 0,
+        "PWW": false,
+        "sender": "Apex Logistics",
+        "recipient": "GDY68M",
+        "recipientAddressLine1": "Leśna 42",
+        "recipientAddressLine2": "99-577 Warszawa",
+        "phoneNumber": "654974153",
+        "number": "52302862709332918443",
+        "suffix": "9885",
+        "barcode": "6127361614",
+        "squareCode": "1069340623",
+        "remarks": "priority",
+        "refNumber": "97924",
+        "lootIds": [
+          "I4"
+        ]
+      },
+      {
+        "id": "22",
+        "size": "S",
+        "shape": "box",
+        "weight": 5.6,
+        "material": "cardboard-brown",
+        "tapeColor": "white",
+        "fragile": true,
+        "thisSideUp": true,
+        "keepDry": false,
+        "courierRegion": "G18",
+        "destination": "PL/KRK4",
+        "COD": 0,
+        "PWW": false,
+        "sender": "Apex Logistics",
+        "recipient": "LOD449",
+        "recipientAddressLine1": "Łączna 46",
+        "recipientAddressLine2": "75-577 Gdynia",
+        "phoneNumber": "654990853",
+        "number": "52302182173997298443",
+        "suffix": "9665",
+        "barcode": "6128804914",
+        "squareCode": "1061451123",
+        "remarks": null,
+        "refNumber": "41890",
+        "lootIds": [
+          "I23"
+        ]
+      },
+      {
+        "id": "23",
+        "size": "S",
+        "shape": "bag",
+        "weight": 3.8,
+        "material": "cardboard-grey",
+        "tapeColor": "brown",
+        "fragile": false,
+        "thisSideUp": true,
+        "keepDry": true,
+        "courierRegion": "G09",
+        "destination": "PL/KRK4",
+        "COD": 592.37,
+        "PWW": false,
+        "sender": "EuroPack S.A.",
+        "recipient": "KRK118",
+        "recipientAddressLine1": "Klonowa 5",
+        "recipientAddressLine2": "36-274 Lublin",
+        "phoneNumber": "654283653",
+        "number": "52302282035098888443",
+        "suffix": "9495",
+        "barcode": "6127314814",
+        "squareCode": "1064818923",
+        "remarks": null,
+        "refNumber": "81256",
+        "lootIds": [
+          "I24"
+        ]
+      },
+      {
+        "id": "24",
+        "size": "S",
+        "shape": "envelope",
+        "weight": 5.8,
+        "material": "cardboard-grey",
+        "tapeColor": "transparent",
+        "fragile": false,
+        "thisSideUp": false,
+        "keepDry": false,
+        "courierRegion": "G23",
+        "destination": "PL/LOD5",
+        "COD": 0,
+        "PWW": false,
+        "sender": "Firma Żydzik-Gas",
+        "recipient": "POZ571",
+        "recipientAddressLine1": "Letnia 84",
+        "recipientAddressLine2": "76-258 Kraków",
+        "phoneNumber": "654338653",
+        "number": "52302828067407868443",
+        "suffix": "9045",
+        "barcode": "6128274714",
+        "squareCode": "1069516023",
+        "remarks": "oversize",
+        "refNumber": "78408",
+        "lootIds": [
+          "I25"
+        ]
+      },
+      {
+        "id": "25",
+        "size": "S",
+        "shape": "bag",
+        "weight": 7.1,
+        "material": "cardboard-brown",
+        "tapeColor": "brown",
+        "fragile": false,
+        "thisSideUp": true,
+        "keepDry": false,
+        "courierRegion": "G23",
+        "destination": "PL/LOD5",
+        "COD": 977.67,
+        "PWW": true,
+        "sender": "Baltic Freight",
+        "recipient": "GDY68M",
+        "recipientAddressLine1": "Północna 42",
+        "recipientAddressLine2": "24-283 Warszawa",
+        "phoneNumber": "654564453",
+        "number": "52302934966915788443",
+        "suffix": "9145",
+        "barcode": "6125836414",
+        "squareCode": "1063502723",
+        "remarks": "oversize",
+        "refNumber": "76190",
+        "lootIds": [
+          "I26"
+        ]
+      },
+      {
+        "id": "26",
+        "size": "S",
+        "shape": "box",
+        "weight": 2.8,
+        "material": "plastic",
+        "tapeColor": "yellow",
+        "fragile": false,
+        "thisSideUp": true,
+        "keepDry": true,
+        "courierRegion": "G09",
+        "destination": "PL/POZ2",
+        "COD": 0,
+        "PWW": false,
+        "sender": "Trans-Pol",
+        "recipient": "WAW333",
+        "recipientAddressLine1": "Klonowa 47",
+        "recipientAddressLine2": "60-151 Lublin",
+        "phoneNumber": "654310753",
+        "number": "52302664464820408443",
+        "suffix": "9455",
+        "barcode": "6127361114",
+        "squareCode": "1068853623",
+        "remarks": null,
+        "refNumber": "28133",
+        "lootIds": [
+          "I27"
+        ]
+      },
+      {
+        "id": "27",
+        "size": "S",
+        "shape": "box",
+        "weight": 8.9,
+        "material": "stretchfilm",
+        "tapeColor": "white",
+        "fragile": false,
+        "thisSideUp": true,
+        "keepDry": true,
+        "courierRegion": "G09",
+        "destination": "PL/WAW1",
+        "COD": 0,
+        "PWW": false,
+        "sender": "Apex Logistics",
+        "recipient": "KRK118",
+        "recipientAddressLine1": "Północna 34",
+        "recipientAddressLine2": "25-525 Lublin",
+        "phoneNumber": "654237553",
+        "number": "52302722035696398443",
+        "suffix": "9115",
+        "barcode": "6122455314",
+        "squareCode": "1065286923",
+        "remarks": null,
+        "refNumber": "12291",
+        "lootIds": [
+          "I28"
+        ]
+      },
+      {
+        "id": "28",
+        "size": "M",
+        "shape": "bag",
+        "weight": 25.8,
+        "material": "bubblewrap",
+        "tapeColor": "brown",
+        "fragile": false,
+        "thisSideUp": false,
+        "keepDry": false,
+        "courierRegion": "G12",
+        "destination": "PL/KRK4",
+        "COD": 0,
+        "PWW": false,
+        "sender": "Firma Żydzik-Gas",
+        "recipient": "POZ571",
+        "recipientAddressLine1": "Północna 86",
+        "recipientAddressLine2": "95-504 Kraków",
+        "phoneNumber": "654762153",
+        "number": "52302517961503918443",
+        "suffix": "9175",
+        "barcode": "6128327614",
+        "squareCode": "1065050223",
+        "remarks": null,
+        "refNumber": "88716",
+        "lootIds": [
+          "I29"
+        ]
+      },
+      {
+        "id": "29",
+        "size": "L",
+        "shape": "tube",
+        "weight": 21.6,
+        "material": "cardboard-brown",
+        "tapeColor": "transparent",
+        "fragile": false,
+        "thisSideUp": false,
+        "keepDry": false,
+        "courierRegion": "G18",
+        "destination": "PL/LOD5",
+        "COD": 0,
+        "PWW": false,
+        "sender": "Trans-Pol",
+        "recipient": "WAW333",
+        "recipientAddressLine1": "Zakole 19",
+        "recipientAddressLine2": "49-459 Gdynia",
+        "phoneNumber": "654511653",
+        "number": "52302127627882418443",
+        "suffix": "9155",
+        "barcode": "6125444114",
+        "squareCode": "1066502123",
+        "remarks": null,
+        "refNumber": "22915",
+        "lootIds": [
+          "I30"
+        ]
+      },
+      {
+        "id": "30",
+        "size": "S",
+        "shape": "box",
+        "weight": 6.4,
+        "material": "plastic",
+        "tapeColor": "brown",
+        "fragile": false,
+        "thisSideUp": false,
+        "keepDry": true,
+        "courierRegion": "G18",
+        "destination": "PL/WAW1",
+        "COD": 0,
+        "PWW": false,
+        "sender": "EuroPack S.A.",
+        "recipient": "POZ571",
+        "recipientAddressLine1": "Klonowa 116",
+        "recipientAddressLine2": "87-970 Kraków",
+        "phoneNumber": "654060753",
+        "number": "52302017214459448443",
+        "suffix": "9335",
+        "barcode": "6121177614",
+        "squareCode": "1062466923",
+        "remarks": null,
+        "refNumber": "55516",
+        "lootIds": [
+          "I31"
+        ]
+      },
+      {
+        "id": "31",
+        "size": "S",
+        "shape": "box",
+        "weight": 2.7,
+        "material": "bubblewrap",
+        "tapeColor": "transparent",
+        "fragile": true,
+        "thisSideUp": true,
+        "keepDry": true,
+        "courierRegion": "G18",
+        "destination": "PL/POZ2",
+        "COD": 613.72,
+        "PWW": false,
+        "sender": "Trans-Pol",
+        "recipient": "KRK118",
+        "recipientAddressLine1": "Cwertyka 8",
+        "recipientAddressLine2": "76-771 Gdynia",
+        "phoneNumber": "654663053",
+        "number": "52302156412975198443",
+        "suffix": "9765",
+        "barcode": "6123491014",
+        "squareCode": "1068653623",
+        "remarks": null,
+        "refNumber": "67101",
+        "lootIds": [
+          "I32"
+        ]
+      },
+      {
+        "id": "32",
+        "size": "S",
+        "shape": "box",
+        "weight": 2.9,
+        "material": "cardboard-grey",
+        "tapeColor": "transparent",
+        "fragile": false,
+        "thisSideUp": true,
+        "keepDry": false,
+        "courierRegion": "G12",
+        "destination": "PL/WAW1",
+        "COD": 0,
+        "PWW": true,
+        "sender": "Apex Logistics",
+        "recipient": "WAW333",
+        "recipientAddressLine1": "Letnia 11",
+        "recipientAddressLine2": "63-516 Lublin",
+        "phoneNumber": "654092153",
+        "number": "52302662739152718443",
+        "suffix": "9165",
+        "barcode": "6121851214",
+        "squareCode": "1069153923",
+        "remarks": null,
+        "refNumber": "67013",
+        "lootIds": [
+          "I33"
+        ]
+      },
+      {
+        "id": "33",
+        "size": "S",
+        "shape": "box",
+        "weight": 2.6,
+        "material": "bubblewrap",
+        "tapeColor": "transparent",
+        "fragile": true,
+        "thisSideUp": true,
+        "keepDry": false,
+        "courierRegion": "G12",
+        "destination": "PL/LOD5",
+        "COD": 0,
+        "PWW": false,
+        "sender": "Trans-Pol",
+        "recipient": "POZ571",
+        "recipientAddressLine1": "Północna 62",
+        "recipientAddressLine2": "10-976 Gdynia",
+        "phoneNumber": "654727353",
+        "number": "52302762945092908443",
+        "suffix": "9265",
+        "barcode": "6129532814",
+        "squareCode": "1067449923",
+        "remarks": null,
+        "refNumber": "62339",
+        "lootIds": [
+          "I3"
+        ]
+      },
+      {
+        "id": "34",
+        "size": "S",
+        "shape": "tube",
+        "weight": 6.6,
+        "material": "cardboard-grey",
+        "tapeColor": "brown",
+        "fragile": false,
+        "thisSideUp": true,
+        "keepDry": true,
+        "courierRegion": "G09",
+        "destination": "PL/LOD5",
+        "COD": 0,
+        "PWW": false,
+        "sender": "Trans-Pol",
+        "recipient": "HGH923",
+        "recipientAddressLine1": "Klonowa 29",
+        "recipientAddressLine2": "50-641 Poznań",
+        "phoneNumber": "654876053",
+        "number": "52302675813881268443",
+        "suffix": "9515",
+        "barcode": "6125243714",
+        "squareCode": "1068268423",
+        "remarks": "oversize",
+        "refNumber": "52749",
+        "lootIds": [
+          "I34"
+        ]
+      },
+      {
+        "id": "35",
+        "size": "M",
+        "shape": "box",
+        "weight": 13.2,
+        "material": "plastic",
+        "tapeColor": "white",
+        "fragile": false,
+        "thisSideUp": true,
+        "keepDry": false,
+        "courierRegion": "G18",
+        "destination": "PL/WAW1",
+        "COD": 0,
+        "PWW": false,
+        "sender": "Baltic Freight",
+        "recipient": "LOD449",
+        "recipientAddressLine1": "Leśna 58",
+        "recipientAddressLine2": "34-916 Lublin",
+        "phoneNumber": "654994453",
+        "number": "52302264928022518443",
+        "suffix": "9595",
+        "barcode": "6125862514",
+        "squareCode": "1065560123",
+        "remarks": null,
+        "refNumber": "97370",
+        "lootIds": [
+          "I2"
+        ]
+      },
+      {
+        "id": "36",
+        "size": "L",
+        "shape": "envelope",
+        "weight": 20.8,
+        "material": "cardboard-brown",
+        "tapeColor": "brown",
+        "fragile": false,
+        "thisSideUp": false,
+        "keepDry": false,
+        "courierRegion": "G18",
+        "destination": "PL/GD3",
+        "COD": 0,
+        "PWW": false,
+        "sender": "Baltic Freight",
+        "recipient": "KRK118",
+        "recipientAddressLine1": "Zakole 67",
+        "recipientAddressLine2": "47-698 Kraków",
+        "phoneNumber": "654202353",
+        "number": "52302008988954538443",
+        "suffix": "9105",
+        "barcode": "6124586914",
+        "squareCode": "1060985523",
+        "remarks": null,
+        "refNumber": "71779",
+        "lootIds": [
+          "I35"
+        ]
+      },
+      {
+        "id": "37",
+        "size": "M",
+        "shape": "bag",
+        "weight": 13.1,
+        "material": "cardboard-grey",
+        "tapeColor": "transparent",
+        "fragile": false,
+        "thisSideUp": true,
+        "keepDry": false,
+        "courierRegion": "G12",
+        "destination": "PL/POZ2",
+        "COD": 580.33,
+        "PWW": false,
+        "sender": "Apex Logistics",
+        "recipient": "WAW333",
+        "recipientAddressLine1": "Klonowa 86",
+        "recipientAddressLine2": "59-341 Lublin",
+        "phoneNumber": "654808553",
+        "number": "52302662856646018443",
+        "suffix": "9225",
+        "barcode": "6123437414",
+        "squareCode": "1069714723",
+        "remarks": null,
+        "refNumber": "19316",
+        "lootIds": [
+          "I36"
+        ]
+      },
+      {
+        "id": "38",
+        "size": "M",
+        "shape": "bag",
+        "weight": 11.1,
+        "material": "plastic",
+        "tapeColor": "yellow",
+        "fragile": false,
+        "thisSideUp": false,
+        "keepDry": false,
+        "courierRegion": "G23",
+        "destination": "PL/KRK4",
+        "COD": 0,
+        "PWW": false,
+        "sender": "EuroPack S.A.",
+        "recipient": "KRK118",
+        "recipientAddressLine1": "Północna 92",
+        "recipientAddressLine2": "22-626 Gdynia",
+        "phoneNumber": "654351653",
+        "number": "52302198974700538443",
+        "suffix": "9675",
+        "barcode": "6124579814",
+        "squareCode": "1062385923",
+        "remarks": null,
+        "refNumber": "16156",
+        "lootIds": [
+          "I37"
+        ]
+      },
+      {
+        "id": "39",
+        "size": "M",
+        "shape": "bag",
+        "weight": 9.1,
+        "material": "cardboard-brown",
+        "tapeColor": "brown",
+        "fragile": false,
+        "thisSideUp": true,
+        "keepDry": true,
+        "courierRegion": "G23",
+        "destination": "PL/WAW1",
+        "COD": 528.96,
+        "PWW": false,
+        "sender": "Firma Żydzik-Gas",
+        "recipient": "KRK118",
+        "recipientAddressLine1": "Leśna 114",
+        "recipientAddressLine2": "50-697 Lublin",
+        "phoneNumber": "654966753",
+        "number": "52302132549221218443",
+        "suffix": "9815",
+        "barcode": "6124425714",
+        "squareCode": "1065026723",
+        "remarks": null,
+        "refNumber": "35272",
+        "lootIds": [
+          "I38"
+        ]
+      },
+      {
+        "id": "40",
+        "size": "M",
+        "shape": "box",
+        "weight": 10,
+        "material": "cardboard-grey",
+        "tapeColor": "yellow",
+        "fragile": false,
+        "thisSideUp": true,
+        "keepDry": false,
+        "courierRegion": "G23",
+        "destination": "PL/KRK4",
+        "COD": 0,
+        "PWW": false,
+        "sender": "Baltic Freight",
+        "recipient": "LOD449",
+        "recipientAddressLine1": "Północna 78",
+        "recipientAddressLine2": "23-120 Warszawa",
+        "phoneNumber": "654802653",
+        "number": "52302790933764078443",
+        "suffix": "9725",
+        "barcode": "6128523014",
+        "squareCode": "1069085423",
+        "remarks": "oversize",
+        "refNumber": "71640",
+        "lootIds": [
+          "I39"
+        ]
+      },
+      {
+        "id": "41",
+        "size": "M",
+        "shape": "bag",
+        "weight": 11.1,
+        "material": "stretchfilm",
+        "tapeColor": "brown",
+        "fragile": false,
+        "thisSideUp": true,
+        "keepDry": true,
+        "courierRegion": "G23",
+        "destination": "PL/POZ2",
+        "COD": 0,
+        "PWW": true,
+        "sender": "Trans-Pol",
+        "recipient": "WAW333",
+        "recipientAddressLine1": "Klonowa 36",
+        "recipientAddressLine2": "68-680 Lublin",
+        "phoneNumber": "654334553",
+        "number": "52302530225043118443",
+        "suffix": "9805",
+        "barcode": "6125926014",
+        "squareCode": "1065020723",
+        "remarks": "priority",
+        "refNumber": "61957",
+        "lootIds": [
+          "I40"
+        ]
+      },
+      {
+        "id": "42",
+        "size": "M",
+        "shape": "box",
+        "weight": 7,
+        "material": "plastic",
+        "tapeColor": "yellow",
+        "fragile": false,
+        "thisSideUp": true,
+        "keepDry": false,
+        "courierRegion": "G18",
+        "destination": "PL/GD3",
+        "COD": 0,
+        "PWW": false,
+        "sender": "Firma Żydzik-Gas",
+        "recipient": "WAW333",
+        "recipientAddressLine1": "Cwertyka 53",
+        "recipientAddressLine2": "42-252 Warszawa",
+        "phoneNumber": "654647653",
+        "number": "52302721749814718443",
+        "suffix": "9095",
+        "barcode": "6129878114",
+        "squareCode": "1061281523",
+        "remarks": "priority",
+        "refNumber": "28034",
+        "lootIds": [
+          "I41"
+        ]
+      },
+      {
+        "id": "43",
+        "size": "S",
+        "shape": "box",
+        "weight": 10.8,
+        "material": "stretchfilm",
+        "tapeColor": "transparent",
+        "fragile": false,
+        "thisSideUp": true,
+        "keepDry": true,
+        "courierRegion": "G18",
+        "destination": "PL/GD3",
+        "COD": 0,
+        "PWW": false,
+        "sender": "Firma Żydzik-Gas",
+        "recipient": "POZ571",
+        "recipientAddressLine1": "Zakole 68",
+        "recipientAddressLine2": "27-806 Gdynia",
+        "phoneNumber": "654178053",
+        "number": "52302864985002248443",
+        "suffix": "9005",
+        "barcode": "6129235914",
+        "squareCode": "1068782523",
+        "remarks": null,
+        "refNumber": "46938",
+        "lootIds": [
+          "I42"
+        ]
+      },
+      {
+        "id": "44",
+        "size": "M",
+        "shape": "envelope",
+        "weight": 12,
+        "material": "cardboard-grey",
+        "tapeColor": "brown",
+        "fragile": false,
+        "thisSideUp": false,
+        "keepDry": false,
+        "courierRegion": "G18",
+        "destination": "PL/GD3",
+        "COD": 0,
+        "PWW": false,
+        "sender": "Apex Logistics",
+        "recipient": "LOD449",
+        "recipientAddressLine1": "Łączna 1",
+        "recipientAddressLine2": "27-254 Poznań",
+        "phoneNumber": "654931453",
+        "number": "52302912829769878443",
+        "suffix": "9585",
+        "barcode": "6126080214",
+        "squareCode": "1068692323",
+        "remarks": null,
+        "refNumber": "34499",
+        "lootIds": [
+          "I43"
+        ]
+      },
+      {
+        "id": "45",
+        "size": "L",
+        "shape": "box",
+        "weight": 14.7,
+        "material": "cardboard-grey",
+        "tapeColor": "transparent",
+        "fragile": false,
+        "thisSideUp": false,
+        "keepDry": true,
+        "courierRegion": "G23",
+        "destination": "PL/KRK4",
+        "COD": 0,
+        "PWW": false,
+        "sender": "Trans-Pol",
+        "recipient": "GDY68M",
+        "recipientAddressLine1": "Klonowa 29",
+        "recipientAddressLine2": "42-632 Gdynia",
+        "phoneNumber": "654509453",
+        "number": "52302681177810758443",
+        "suffix": "9875",
+        "barcode": "6127555814",
+        "squareCode": "1066804423",
+        "remarks": null,
+        "refNumber": "79184",
+        "lootIds": [
+          "I44"
+        ]
+      },
+      {
+        "id": "46",
+        "size": "L",
+        "shape": "box",
+        "weight": 15.5,
+        "material": "stretchfilm",
+        "tapeColor": "white",
+        "fragile": false,
+        "thisSideUp": true,
+        "keepDry": true,
+        "courierRegion": "G12",
+        "destination": "PL/GD3",
+        "COD": 980.88,
+        "PWW": false,
+        "sender": "EuroPack S.A.",
+        "recipient": "LOD449",
+        "recipientAddressLine1": "Północna 4",
+        "recipientAddressLine2": "16-572 Warszawa",
+        "phoneNumber": "654624953",
+        "number": "52302905439296868443",
+        "suffix": "9865",
+        "barcode": "6123839514",
+        "squareCode": "1064720523",
+        "remarks": null,
+        "refNumber": "62045",
+        "lootIds": [
+          "I45"
+        ]
+      },
+      {
+        "id": "47",
+        "size": "M",
+        "shape": "bag",
+        "weight": 8.8,
+        "material": "cardboard-brown",
+        "tapeColor": "transparent",
+        "fragile": true,
+        "thisSideUp": true,
+        "keepDry": true,
+        "courierRegion": "G23",
+        "destination": "PL/WAW1",
+        "COD": 0,
+        "PWW": false,
+        "sender": "Apex Logistics",
+        "recipient": "POZ571",
+        "recipientAddressLine1": "Łączna 33",
+        "recipientAddressLine2": "67-416 Gdynia",
+        "phoneNumber": "654050153",
+        "number": "52302680289374988443",
+        "suffix": "9745",
+        "barcode": "6120185414",
+        "squareCode": "1069493923",
+        "remarks": "priority",
+        "refNumber": "24179",
+        "lootIds": [
+          "I46"
+        ]
+      },
+      {
+        "id": "48",
+        "size": "M",
+        "shape": "envelope",
+        "weight": 13.8,
+        "material": "bubblewrap",
+        "tapeColor": "yellow",
+        "fragile": false,
+        "thisSideUp": false,
+        "keepDry": false,
+        "courierRegion": "G23",
+        "destination": "PL/WAW1",
+        "COD": 0,
+        "PWW": false,
+        "sender": "Trans-Pol",
+        "recipient": "GDY68M",
+        "recipientAddressLine1": "Klonowa 62",
+        "recipientAddressLine2": "93-383 Warszawa",
+        "phoneNumber": "654659153",
+        "number": "52302272363472248443",
+        "suffix": "9025",
+        "barcode": "6127189814",
+        "squareCode": "1069637023",
+        "remarks": "fragile",
+        "refNumber": "35493",
+        "lootIds": [
+          "I47"
+        ]
+      },
+      {
+        "id": "49",
+        "size": "M",
+        "shape": "envelope",
+        "weight": 8.2,
+        "material": "cardboard-grey",
+        "tapeColor": "brown",
+        "fragile": false,
+        "thisSideUp": false,
+        "keepDry": false,
+        "courierRegion": "G18",
+        "destination": "PL/WAW1",
+        "COD": 0,
+        "PWW": false,
+        "sender": "Firma Żydzik-Gas",
+        "recipient": "WAW333",
+        "recipientAddressLine1": "Cwertyka 25",
+        "recipientAddressLine2": "15-314 Lublin",
+        "phoneNumber": "654187253",
+        "number": "52302892464103808443",
+        "suffix": "9575",
+        "barcode": "6123110714",
+        "squareCode": "1064527023",
+        "remarks": "fragile",
+        "refNumber": "36341",
+        "lootIds": [
+          "I48"
+        ]
+      },
+      {
+        "id": "50",
+        "size": "M",
+        "shape": "box",
+        "weight": 7.6,
+        "material": "cardboard-grey",
+        "tapeColor": "white",
+        "fragile": false,
+        "thisSideUp": true,
+        "keepDry": false,
+        "courierRegion": "G23",
+        "destination": "PL/WAW1",
+        "COD": 0,
+        "PWW": true,
+        "sender": "Firma Żydzik-Gas",
+        "recipient": "HGH923",
+        "recipientAddressLine1": "Leśna 47",
+        "recipientAddressLine2": "34-855 Lublin",
+        "phoneNumber": "654757253",
+        "number": "52302227824895448443",
+        "suffix": "9435",
+        "barcode": "6127494514",
+        "squareCode": "1065008523",
+        "remarks": null,
+        "refNumber": "38992",
+        "lootIds": [
+          "I49"
+        ]
+      },
+      {
+        "id": "51",
+        "size": "M",
+        "shape": "envelope",
+        "weight": 17.3,
+        "material": "cardboard-grey",
+        "tapeColor": "transparent",
+        "fragile": false,
+        "thisSideUp": false,
+        "keepDry": false,
+        "courierRegion": "G09",
+        "destination": "PL/GD3",
+        "COD": 0,
+        "PWW": true,
+        "sender": "Firma Żydzik-Gas",
+        "recipient": "KRK118",
+        "recipientAddressLine1": "Łączna 52",
+        "recipientAddressLine2": "81-472 Lublin",
+        "phoneNumber": "654012753",
+        "number": "52302118545085818443",
+        "suffix": "9385",
+        "barcode": "6127590014",
+        "squareCode": "1060893923",
+        "remarks": null,
+        "refNumber": "25837",
+        "lootIds": [
+          "I50"
+        ]
+      }
+    ],
+    "items": [
+      {
+        "id": "I1",
+        "type": "crowbar",
+        "props": {},
+        "slotId": "bottom-left"
+      },
+      {
+        "id": "I2",
+        "type": "screwdriver",
+        "props": {},
+        "slotId": "top-right"
+      },
+      {
+        "id": "I3",
+        "type": "tapeCutter",
+        "props": {},
+        "slotId": "center"
+      },
+      {
+        "id": "I4",
+        "type": "magnetKey",
+        "props": {},
+        "slotId": "control"
+      },
+      {
+        "id": "I5",
+        "type": "fillerItem",
+        "props": {
+          "variant": "labelStub"
+        },
+        "slotId": "filler"
+      },
+      {
+        "id": "I6",
+        "type": "fillerItem",
+        "props": {
+          "variant": "foamPiece"
+        },
+        "slotId": "filler"
+      },
+      {
+        "id": "I7",
+        "type": "fillerItem",
+        "props": {
+          "variant": "scrapPaper"
+        },
+        "slotId": "filler"
+      },
+      {
+        "id": "I8",
+        "type": "fillerItem",
+        "props": {
+          "variant": "scrapPaper"
+        },
+        "slotId": "filler"
+      },
+      {
+        "id": "I9",
+        "type": "fillerItem",
+        "props": {
+          "variant": "plasticSeal"
+        },
+        "slotId": "filler"
+      },
+      {
+        "id": "I10",
+        "type": "fillerItem",
+        "props": {
+          "variant": "zipTie"
+        },
+        "slotId": "filler"
+      },
+      {
+        "id": "I11",
+        "type": "fillerItem",
+        "props": {
+          "variant": "scrapPaper"
+        },
+        "slotId": "filler"
+      },
+      {
+        "id": "I12",
+        "type": "fillerItem",
+        "props": {
+          "variant": "labelStub"
+        },
+        "slotId": "filler"
+      },
+      {
+        "id": "I13",
+        "type": "fillerItem",
+        "props": {
+          "variant": "plasticSeal"
+        },
+        "slotId": "filler"
+      },
+      {
+        "id": "I14",
+        "type": "fillerItem",
+        "props": {
+          "variant": "foamPiece"
+        },
+        "slotId": "filler"
+      },
+      {
+        "id": "I15",
+        "type": "fillerItem",
+        "props": {
+          "variant": "scrapPaper"
+        },
+        "slotId": "filler"
+      },
+      {
+        "id": "I16",
+        "type": "fillerItem",
+        "props": {
+          "variant": "scrapPaper"
+        },
+        "slotId": "filler"
+      },
+      {
+        "id": "I17",
+        "type": "fillerItem",
+        "props": {
+          "variant": "scrapPaper"
+        },
+        "slotId": "filler"
+      },
+      {
+        "id": "I18",
+        "type": "fillerItem",
+        "props": {
+          "variant": "scrapPaper"
+        },
+        "slotId": "filler"
+      },
+      {
+        "id": "I19",
+        "type": "fillerItem",
+        "props": {
+          "variant": "scrapPaper"
+        },
+        "slotId": "filler"
+      },
+      {
+        "id": "I20",
+        "type": "fillerItem",
+        "props": {
+          "variant": "zipTie"
+        },
+        "slotId": "filler"
+      },
+      {
+        "id": "I21",
+        "type": "fillerItem",
+        "props": {
+          "variant": "labelStub"
+        },
+        "slotId": "filler"
+      },
+      {
+        "id": "I22",
+        "type": "fillerItem",
+        "props": {
+          "variant": "labelStub"
+        },
+        "slotId": "filler"
+      },
+      {
+        "id": "I23",
+        "type": "fillerItem",
+        "props": {
+          "variant": "zipTie"
+        },
+        "slotId": "filler"
+      },
+      {
+        "id": "I24",
+        "type": "fillerItem",
+        "props": {
+          "variant": "foamPiece"
+        },
+        "slotId": "filler"
+      },
+      {
+        "id": "I25",
+        "type": "fillerItem",
+        "props": {
+          "variant": "plasticSeal"
+        },
+        "slotId": "filler"
+      },
+      {
+        "id": "I26",
+        "type": "fillerItem",
+        "props": {
+          "variant": "scrapPaper"
+        },
+        "slotId": "filler"
+      },
+      {
+        "id": "I27",
+        "type": "fillerItem",
+        "props": {
+          "variant": "scrapPaper"
+        },
+        "slotId": "filler"
+      },
+      {
+        "id": "I28",
+        "type": "fillerItem",
+        "props": {
+          "variant": "foamPiece"
+        },
+        "slotId": "filler"
+      },
+      {
+        "id": "I29",
+        "type": "fillerItem",
+        "props": {
+          "variant": "labelStub"
+        },
+        "slotId": "filler"
+      },
+      {
+        "id": "I30",
+        "type": "fillerItem",
+        "props": {
+          "variant": "foamPiece"
+        },
+        "slotId": "filler"
+      },
+      {
+        "id": "I31",
+        "type": "fillerItem",
+        "props": {
+          "variant": "foamPiece"
+        },
+        "slotId": "filler"
+      },
+      {
+        "id": "I32",
+        "type": "fillerItem",
+        "props": {
+          "variant": "plasticSeal"
+        },
+        "slotId": "filler"
+      },
+      {
+        "id": "I33",
+        "type": "fillerItem",
+        "props": {
+          "variant": "foamPiece"
+        },
+        "slotId": "filler"
+      },
+      {
+        "id": "I34",
+        "type": "fillerItem",
+        "props": {
+          "variant": "labelStub"
+        },
+        "slotId": "filler"
+      },
+      {
+        "id": "I35",
+        "type": "fillerItem",
+        "props": {
+          "variant": "labelStub"
+        },
+        "slotId": "filler"
+      },
+      {
+        "id": "I36",
+        "type": "fillerItem",
+        "props": {
+          "variant": "foamPiece"
+        },
+        "slotId": "filler"
+      },
+      {
+        "id": "I37",
+        "type": "fillerItem",
+        "props": {
+          "variant": "labelStub"
+        },
+        "slotId": "filler"
+      },
+      {
+        "id": "I38",
+        "type": "fillerItem",
+        "props": {
+          "variant": "labelStub"
+        },
+        "slotId": "filler"
+      },
+      {
+        "id": "I39",
+        "type": "fillerItem",
+        "props": {
+          "variant": "scrapPaper"
+        },
+        "slotId": "filler"
+      },
+      {
+        "id": "I40",
+        "type": "fillerItem",
+        "props": {
+          "variant": "foamPiece"
+        },
+        "slotId": "filler"
+      },
+      {
+        "id": "I41",
+        "type": "fillerItem",
+        "props": {
+          "variant": "labelStub"
+        },
+        "slotId": "filler"
+      },
+      {
+        "id": "I42",
+        "type": "fillerItem",
+        "props": {
+          "variant": "labelStub"
+        },
+        "slotId": "filler"
+      },
+      {
+        "id": "I43",
+        "type": "fillerItem",
+        "props": {
+          "variant": "scrapPaper"
+        },
+        "slotId": "filler"
+      },
+      {
+        "id": "I44",
+        "type": "fillerItem",
+        "props": {
+          "variant": "scrapPaper"
+        },
+        "slotId": "filler"
+      },
+      {
+        "id": "I45",
+        "type": "fillerItem",
+        "props": {
+          "variant": "scrapPaper"
+        },
+        "slotId": "filler"
+      },
+      {
+        "id": "I46",
+        "type": "fillerItem",
+        "props": {
+          "variant": "scrapPaper"
+        },
+        "slotId": "filler"
+      },
+      {
+        "id": "I47",
+        "type": "fillerItem",
+        "props": {
+          "variant": "plasticSeal"
+        },
+        "slotId": "filler"
+      },
+      {
+        "id": "I48",
+        "type": "fillerItem",
+        "props": {
+          "variant": "plasticSeal"
+        },
+        "slotId": "filler"
+      },
+      {
+        "id": "I49",
+        "type": "fillerItem",
+        "props": {
+          "variant": "foamPiece"
+        },
+        "slotId": "filler"
+      },
+      {
+        "id": "I50",
+        "type": "fillerItem",
+        "props": {
+          "variant": "scrapPaper"
+        },
+        "slotId": "filler"
+      }
+    ],
+    "winningPackageId": "6",
+    "packageInfos": {
+      "6": {}
+    },
+    "graphStartLockerId": "75"
+  }
+}

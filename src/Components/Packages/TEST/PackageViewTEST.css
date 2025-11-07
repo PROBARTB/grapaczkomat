@@ -1,0 +1,66 @@
+.PackageViewTEST.pkgScene {
+  position: relative;
+  width: var(--width);
+  /* Wysokość całkowita zależy od foreshortening frontu + “rzutowanej” góry */
+  height: calc(var(--height) * (1 - 0.35 * var(--view)) + var(--depth) * (0.35 + 0.25 * var(--view)));
+  margin: 16px;
+  perspective: 800px; /* spójna dla wszystkich */
+  transform-style: preserve-3d;
+  display: inline-block;
+  /* tło materiału: dziedziczone na panelach przez background: inherit */
+  background: transparent;
+  --angle: calc(80deg * var(--view));
+  --top-height-projected: calc(
+    (var(--depth) * cos(var(--angle))) /
+    (1 + (var(--depth) * sin(var(--angle)) / 800px))
+  );
+}
+.PackageViewTEST .pkgFront, .PackageViewTEST .pkgTop {
+  position: absolute;
+  width: var(--width);
+  background: var(--base);
+  box-shadow: inset 0 0 8px rgba(0,0,0,0.08);
+}
+.PackageViewTEST .pkgFront {
+  height: var(--height);
+  left: 0;
+  top: var(--top-height-projected);
+  transform-origin: top center;
+  transform:
+    translateY(0px)
+    rotateX(calc(-80deg * ( 1 - var(--view))))
+    translateZ(0px);
+  box-shadow: 0 14px 22px rgba(0,0,0,0.12);
+  filter: brightness(calc(1 - 0.05 * var(--view)));
+}
+.PackageViewTEST .pkgTop {
+  height: var(--depth);
+  left: 0;
+  top: calc((-1 * var(--depth)) + var(--top-height-projected));
+  transform-origin: bottom center;
+  transform:
+    translateY(0px)
+    rotateX(var(--angle))
+    translateZ(0px);
+  box-shadow: 0 14px 22px rgba(0,0,0,0.12);
+  filter: brightness(calc(1 + 0.04 * var(--view)));
+}
+
+
+
+/* Materiały */
+.PackageViewTEST.pkgScene .mat { position: absolute; background: var(--bg); width: 100%; height: 100%; background-size: cover; }
+
+.PackageViewTEST .mat-cardboard-grey     { --base: #a57a44; --bg: url(/packages/cardboard-grey.png) }
+.PackageViewTEST .mat-cardboard-white    { --base: #e7e3dc; --bg: url(/packages/cardboard-white.jpg) }
+.PackageViewTEST .mat-paper-grey         { --base: #a57a44; --bg: url(/packages/paper-grey.jpg) }
+.PackageViewTEST .mat-paper-white        { --base: #f2f2f2; --bg: url(/packages/paper-white.jpg) }
+.PackageViewTEST .mat-bubblewrap         { --base: #5c7d88; --bg: url(/packages/bubblewrap.jpg) }
+.PackageViewTEST .mat-stretchfilm        { --base: #383838; --bg: url(/packages/stretchfilm.jpg) }
+
+/* Taśmy */
+.PackageViewTEST.pkgScene .tape { position: absolute; pointer-events: none; background: var(--tape-bg) }
+
+.PackageViewTEST .tape-transparent   { --tape-bg: url(/packages/tape-transparent.png); }
+.PackageViewTEST .tape-brown         { --tape-bg: url(/packages/tape-brown.png); }
+.PackageViewTEST .tape-white         { --tape-bg: url(/packages/tape-white.png); }

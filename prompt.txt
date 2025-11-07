@@ -1,0 +1,250 @@
+Zmieniamy trochę podejście: łatwiej generować zagadki od zera niż pod konkretne rozwiązanie i tak zrobimy, a rozwiązania będziemy przypisywać jako kody i numery.
+Podzielmy generator na kilka oddzielnych plików. Oddzielny niech odpowiada za zagadki, oddzielny za zawartość skrytek.
+Flow:
+1. przypisnie typów skrytkom: 10% bomby, 80% paczki, 1 specjalna, reszta puste.
+2. wygenerowanie paczki właściwej.
+3. wygenerowanie reszty paczek, które muszą być unikalne ale mieć co najmniej jedną wspólną cechę z każdą inną paczką (jeśli się nie da wywalamy error).
+3.1. wygenerowanie zawartości paczek: losowo informacja lub przedmiot, ale zapewniając że zostanie rozdysponowane co najmniej 80% informacji. Zawartość nie może się powtarzać. Jeśli niemozliwe spełnienie kryteriów to wywalamy error.
+4. wygenerowanie graphu zamkniętej pętli uwzględniając X specjalnych paczek (od których nie ma połączenia, jest tylko jedno do nich) oraz uwzględniając możliwość 1 lub 2 (prawdopodobieństwo na dwie to 30%) zagadek trudnych, czyli dwóch połączeń wychodzących z jednej skrytki. Zagadka łatwa pojawia się zawsze jedna ale prowadzi do tej samej skrytki co jedna z trudnych. Graph ma zapewniać max 2 połączenia prowadzące do danej skrytki.
+5. wygenerowanie zagadek na podstawie graphu: numery skrytek (wyniki łatwych) są przypisywane do tych skrytek, kody (wyniki trudnych) też są przypisywane, ale jedna skrytka może mieć wiele kodów otwarcia. rozwiązania zagedek nie mogą się powtarzać.
+6. połączenie wszystkiego w całość.
+6.1. wygenerowanie tablicy numer skrytki -> kordynaty wiersz kolumna.
+
+PACZKA (każda): rozmiar s/m/l, waga min-max, materiał, kolor taśmy, nadawca, region kurierski (np. G18), destynacja (np. GD3), odbiorca (np. GDY68M), numer (unikalny - jako informacja podany fragment, który się ma powtarzać w kilku paczkach), suffix (też unikalny), numer kodu qr (może być brak), położenie pionowe góra/środek/dół, położenie poziome lewo/środek/prawo.
+PRZEDMIOTY: łom, wytrych, klucz, mapa cz1, mapa cz2, waga, skaner, karta dostępu, notatnik, radio, baterie.
+ZAGADKI TRUDNE wynik 6-9 znaków: kod morsa, dodawanie ascii, polybius, operacja +/-///* na liczbach innych systemów (2, 8, 16), równanie matematyczne z niewiadomą, nierówność kwadratowa, wyznaczenie abc f kwadratowej, data historyczna.
+ZAGADKI ŁATWE wynik 2-5 znaków: anagram, liczba rzymska, pojedyncza liczba innego systemu (2, 8, 16), pierwiastek, proste działanie matematyczne.
+Nic już nie dodawaj do tych wymienionych rzeczy. Głęboko się zastanów przed odpowiedzią.
+
+
+////////////////////
+mamy generowanie skrytek paczkomatu. teraz potrzebujemy wymyślić jak zrobić resztę. mamy json z danymi paczek i skrytek: chcemy mieć komponenty paczki, skrytki. Struktura json: skrytki: [{number, openCodes:[], type:empty/full/bomb, coords:{col,row}, size, packageID, puzzleIDs:[]}]. zagadki: [{id,difficulty,prompt,hint,solution}]. paczki: [{id,size,weight,material,tapeColor,sender,region,destination,recipient,number,suffix,qr,loot:{type,item},packageinfo}]. openCodes - kody ktore trzeba wpisać w panelu sterujacym i otwiera sie ta skrytka - panel sterujacy też tzeba zrobic, najlepiej jako oddzielny komponent ale zintegrowany z komponentem paczkomat. w zagadkach - difficulty:easy solution to number skrytki, a difficulty:hard solution to kod do wpisania na panelu.
+
+We are creating webapp game implementing package machine Paczkomat. Help me with the code. Currently we have Paczkomat.jsx:
+But we need will modify it to use props as input and use components for locker and controlpanel. At first, lets make a draft how do we want the architecture. We need components:
+Locker - can be opened using usableitem or controlpanel, has props, has a set of puzzles, can have a bomb which triggers event in game component while opened, has a slot for package (can be inserted in or out by dragging) , ControlPanel - user can insert code to open a locker, Package - has many parameters which affect its style, has a label with lots of info, can be inserted in or out the locker, can be opened with a usableitem and has loot (hintinfo or usableitem),
+UsableItem - user collects items and can select and use them, eg. crowbar for opening lockers or scissors to open a package,
+HintInfo - collectable similar to usableitem, although doesn't do anything and can't be used, just for seeing the hint,
+main Game component - for clear data flow, here we can manage the game, and hold states like the selected item. 
+Also here is a general data structure:
+lockers: [{number, openCodes:[], type:empty/full/bomb, coords:{col,row}, size, packageID, puzzleIDs:[]}]. zagadki: [{id,difficulty,prompt,hint,solution}]. packages: [{id,size,weight,material,tapeColor,sender,region,destination,recipient,number,suffix,qr,loot:{type,item},packageinfo}]. openCodes - to input on controlpanel to open related locker (that has this code), puzles - in difficulty:easy the solution is locker number, and in difficulty:hard solution is an openCode.
+For now, do not provide any code, just tell me how to structure all of theese to make sense and describe how do you see all of the components (what do they do, key variables and functions, relations to others). If you have any questions or need me to explain something more precisely you are free to ask.
+
+Answering to your question: puzzles are only displayed inside the lockers and are not interactive or handled. player solves the puzzle himself and gets the answear that he can use as an opencode for the controlpanel or he kows the location of the next safe locker depending on the type of solved puzzle. Therefore, neither the locker or the game needs logic for puzzles, except for rendering it. Also, i thought on it and realized that it would be better to not hold everything in the game component. Let's decentralize it. Packages can stay in the game component, but lets put lockers in Paczkomat. Usableitems and HintInfos can be handled in Inventory component. Very important notice: for flexibility we want for example the logic of opening the locker with usableitem in the item, opening with code in the controlpanel, not in the locker component. This ensures that we can add more items and other ways of opening a locker without changing the locker's code. For the usableitem we even want to check what it was used on in the items code, not the locker or package (if it is doable and worth it in react). In this example Locker needs to only provide a simple interface for opening/closing (or this can be done by paczkomat which manages its lockers, choose which way is simpler in react). Same applies to ControlPanel - it checks if the opencode is valid and finds what locker to open and then just calls this locker to open. Another notice: remember that the provided data structure is a fixed input provided to the Game component and it doesn't change or isn't meant to be modified. All required variables need to be created separateley of this json structure. Also it contains only needed input data, variables as lockerOpenState need to be created and are a separate thing. Alright, think deeply on it and provide updated new logical schema/draft of the project. Provide realtions between components.
+
+
+
+Hi, i want you to help me make a universal zoom component ZoomContainer in ReactJS (jsx). The idea is to zoom on any element of class "zoomTarget" after it is right-clicked. I want zooming to be animated. The zoom needs to be calculated in a way that the target element is in the center of the container while zoomed. Do not mess with every element, just zoom the whole container. We also want the zoomed element to have exact amount of padding from the edges of the container, it's value can be defined as a constant. Notice, that we cannot reffer to the vieport in calculations, as the container is not obligated to take the whole screen, so we rather need to refer to it's bounds. As many other agents failed this task providing code that zoomed not the right spot, we will take a different approach. Let's think deeply and describe the architecture and needed calculations, prove that they are correct on an example and if it is satysfying then we'll continue to write the actual code.
+
+
+
+
+const dataJson = {
+  lockers: [
+    {
+        "id": 12
+      "number": "A1",
+      "openCodes": ["184204", "483024"],
+      "type": "full",
+      "coords": { "col": 0, "row": 0 },
+      "size": "L",
+      "packageID": "1",
+      "puzzleIDs": ["11", "111"]
+    },
+  ],
+  puzzles: [
+    {
+      "id": "11",
+      "difficulty": "easy",
+      "prompt": "Zsumuj kody ASCII liter: 86 + 89 + 75 + 90 + 89 + 72 + 70 + 71 + 71",
+      "hint": "odczytaj litery z sum rozbitych na składniki",
+      "solution": "AB723"
+    },
+    {
+      "id": "111",
+      "difficulty": "hard",
+      "prompt": "Rozwiąż szyfr i wpisz kod w panelu",
+      "hint": "Cezar +3",
+      "solution": "735500"
+    },
+  ],
+  packages: [
+    {
+      id: "1",
+      size: "L",
+      shape: "box",
+      weight: "25.3", 
+      material: "cardboard-grey",  
+      tapeColor: "white",
+      fragile: "true",
+      thisSideUp: "true",
+      keepDry: "false"
+      courierRegion: "G18",
+      destination: "PL/GD3",
+      COD: "1000.00",
+      PWW: "false",
+      sender: "Firma Żydzik-Gas",
+      recipient: "GDY68M",
+      recipientAddressLine1: "Cwertyka 56",
+      recipientAddressLine2: "81-183 Gdynia",
+      phoneNumber: "213769420",
+      number: "63055289838118333459",
+      suffix: "8990",
+      barcode: "1981323484",
+      squareCode: "2899026451",
+      remarks: null,
+      refNumber: "37324",
+      loot: { id: "312414},
+    },
+    {
+      id: "2",
+      size: "S",
+      shape: "box",
+      weight: "11.1", 
+      material: "stretchfilm",  
+      tapeColor: "brown",
+      fragile: "false",
+      thisSideUp: "false",
+      courierRegion: "G09",
+      destination: "PL/HG5",
+      COD: "1000.00",
+      PWW: "false",
+      sender: "Rafał Trzaskowski",
+      recipient: "HGH923",
+      recipientAddressLine1: "Łączna 43",
+      recipientAddressLine2: "21-137 Lipinki Łużyckie",
+      phoneNumber: "213769420",
+      number: "123528333400099838118",
+      suffix: "9932",
+      barcode: "1981317402",
+      squareCode: "2894519275",
+      remarks: null,
+      refNumber: "34245",
+      loot: { id: "53535"},
+    }
+  ],
+  items: [
+    {
+        id: "53535",
+        type: "crowbar",
+        props {}.
+    },
+    {
+        id: "312414",
+        type: "packageInfo",
+        props: { packageId: "1", infoType: phoneNumberPart1 }.
+    }
+  ],
+  winningPackageId: "1",
+  packageInfos: {
+    "1": {
+        size: "twoja paczka jest gabarytu A",
+        shape: "twoja paczka jest pudełkiem",
+        weight: "twoja paczka waży od 10 do 15 kg",
+        material,
+        tapeColor,
+        fragile,
+        thisSideUp,
+        courierRegion,
+        destinationCountry,
+        destinationPoint,
+        senderName,
+        senderSurname,
+        recipient,
+        recipientAddressLine1,
+        recipientAddressLine2,
+        phoneNumberPart1,
+        phoneNumberPart2,
+        phoneNumberPart3,
+        numberPart1,
+        numberPart2,
+        numberPart3,
+        // części sa wybrane losowo z numeru (numer musi generowac sie tak, aby te czesci nie pozwalały na bezpośrednie zidentyfikowanie jakiejkolwiek paczki, ale pomagały odfiltrowujac część z nich.). to samo tyczy się suffixu,
+        suffixPart,
+        barcodePart1, barcodePart2,
+        squareCode1, squarecode2,
+        remarks, // czy są obecne cy nie ma
+        locationVertical // w górnej części, czy w dolnej, czy środkowej
+        locationHorizontal // w prawej, w lewej, czy w srodkowej części packoamtu
+
+    }
+  }
+}
+
+
+Potrzebujemy napisać w js generator rund gry implementującej paczkomat.
+Musimy mieć zdefiniowane źródło danych, gdzi będą wszystkie możliwe wartości danych parametrów.
+Generator ma przyjmować seed i wynik dla identycznego seeda ma być zawsze identyczny. Oprócz tego przyjmuje:
+procent zapełnionych skrytek
+procent skrytek z bombami,
+layout paczkomatu,
+
+
+przykładowy layput paczkomatu: layout: [
+      [4, 2, 2, 2, 2, 2, 4],
+      [4, 2, 2, 2, 2, 2, 4],
+      [4, 1, 1, 1, 1, 1, 1, 1, 1, 2, 4],
+      [4, 1, 1, 1, 1, 1, 1, 1, 1, 2, 4],
+      ["controlColumnNew"],
+      [4, 1, 1, 1, 1, 1, 1, 1, 1, 2, 4],
+      [4, 1, 1, 1, 1, 1, 1, 1, 1, 2, 4],
+      [4, 2, 2, 2, 2, 2, 4],
+      [4, 2, 2, 2, 2, 2, 4],
+      [4, 2, 2, 2, 2, 2, 4],
+    ] gdzie 1,2,4 są równoważne z s,m,l (literki też mogą wystąpić zamiennie w layoucie) i oznacza to wielkości skrytek.
+Działanie generatora:
+1. Określenie liczby skrytek z paczką i skrytek z bombą (zrób aby w przyszłości była możliwość dodania więcej typów skrytek).
+2. Losowe rozmieszczenie skrytek w layoucie. Stworzenie tablicy lockers ze skrytkami i zapisanie kordynatów, id, rozmiarow, typów.
+3. Utworzenie zamkniętego (pętla) graphu połączeń pomiędzy skrytkami, gdzie ze skrytki rozmiaru S max 1 połączenie wychodzące, a z M i L max 2 połączenia wychodzące. Połączenia wchodzące max 2 niezależnie od rozmiaru. Graph musi mieć określony punkt startowy (punkt jest na pętli, ma też wchodzące połączenie).
+4. Dla każdego połączenia graphu wygenerowanie oddzielnym modułem dwóch typów zagadek (trudna i łatwa). Generator ma mieć mozliwość losowej generacji różnych rodzajów zagadek obu typów (uwaga: też musi używać seed). Na razie zaimplementuj po dwie testowe zagadki które po prostu w prompt od razu podają odpowiedź, rozwiązania zagadek generuj na podstawie seeda. Przykład: {
+      "id": "11",
+      "difficulty": "easy",
+      "prompt": "TEST PUZZLE 1",
+      "hint": "test puzzle 1 hint",
+      "solution": "AB723"
+    }. Rozwiązaniem zagadki łatwej ma być od 4 do 8 znaków (litery,cyfry), natomiast trudnej 6cyfrowa liczba. Teraz bardzo ważne: Id zagadek przypisywane są do skrytki wyjściowej (wychodzi z niej połączenie graphu) puzzleIDs: [], a rozwiązania: łatwej do number skrytki docelowej, trudnej do openCodes: [] skrytki docelowej. Uwaga: jeśli do skrytki prowadzą dwie relacje (czyli podczs generowania łatwej zagadki skrytka ma już number) to wtedy nie generujemy łatwej zagadki i zostaje tylko trudna.
+5. Stworzenie tablicy paczek. Dla każdej skrytki wygenerowanie jednej paczki. Przykładowa Paczka: {
+id: "1",
+      size: "L",
+      shape: "box",
+      weight: "25.3", 
+      material: "stretchfilm",  
+      tapeColor: "transparent",
+      fragile: "true",
+      thisSideUp: "true",
+      keepDry: "true",
+      courierRegion: "G18",
+      destination: "PL/GD3",
+      COD: "1000.00",
+      PWW: "false",
+      sender: "Firma Żydzik-Gas",
+      recipient: "GDY68M",
+      recipientAddressLine1: "Cwertyka 56",
+      recipientAddressLine2: "81-183 Gdynia",
+      phoneNumber: "213769420",
+      number: "63055289838118333459",
+      suffix: "8990",
+      barcode: "1981323484",
+      squareCode: "2899026451",
+      remarks: null,
+      refNumber: "37324",
+      lootIds: ["2", "3"]}. Ma być 10% prawdopodobieństwa że rozmiar paczki jest o 1 mniejszy niż rozmiar skrytki (np. M w skrytce L), poza tym jest taki sam. Inne wartości są wybierane z dostępnych w stałych parametrach (dla każdego są mozliwe wartości) lub w przypadku ciągów cyfr generowane z seeda, ale Uwaga: trzeba to robić w taki sposób, aby nie było dwóch identycznych paczek, ale nie było też tylko jednej z danym typem wartości (jeśli się da dla ustawionej liczby skrytek). Chcemy system w którym bardzo ciężko zidentyfikować paczkę po jednej lub niewielkiej liczbie znanych właściwości. To samo tyczy się numerów (barcode, squareCode, number, suffix), które są unikalne, ale muszą mieć między sobą wspólne części i wyglądać bardzo podobnie. Generacja paczek niech również będzie oddzielnym modułem generatora.
+6. Wybieranie winningPackageId - jednej paczki która jest w graphie w też zdefiniowanej minimalnej odległości od punktu startowego.
+7. Stworzenie obiektu packageInfos i dla jednego id winningpackageid przypisanie wszystkich informacji o paczce w formie stringa opisującego oraz kilku takich wartości dla numerów które są unikalne - przypisujemy losowo wybrane fragmenty ciągów. Do tego także oddzielny moduł i stringi informacji dla każdej informacji zdefiniowane w stałych.
+8. Stworzenie tablicy items z przedmiotami które będą umieszczone w paczkach. Dla winningPackage nie dodajemy itemu. Itemy które mają być uwzględnione są przekazane do generatora (mogą się powtarzać w przekazanej tablicy), przekazywany jest tylko type, trzeba utworzyć obiekty z id, props (każdy typ itemu musimy rozpatrywać żeby ustawić props), slotId (też jest przekazane).  Musimy też dla każdego parametru packageInfo winningpackage stworzyć item type packageInfo z props.packageId = winningPackageId oraz props.infoType = dany rodzaj informacji. Dla reszty skrytek dla których nie starczyło itemów ustawiamy type fillerItem i pros.type losowy 0-4 zależny od seeda. Dla itemów też zrób oddzielny moduł generatora. Do paczek w lootIds: [] przypisujemy id odpowiadających przedmiotów. Uwaga: w stałych parametrach (żródle danych) mamy dla każdego przedmiotu zdefiniowaną minimalną i maksymalną odległość (ilość połączeń) od punktu startowego graphu i musimy to uwzględniać.
+
+Powinno to wyglądać mniej więcej w tej strukturze: 
+
+
+
+
+
+
+
+
+Jednak dosyć słaby ten generator. Może postaraj się tym razem bardziej i napisz nowy. Bardziej zaawansowany, możesz inspirować się tym i szczególnie zwracać uwagę na jego błędy, ale zrób całkiem nowy. Znane problemy tamtego generatora:
+easy puzzles w ogóle się nie pojawiają w skrytkach. za łatwo zidentyfikować winning package. Dane i packageInfos są niedopracowane - np. kody pocztowe są generowane zamiast wybierane z puli. WinningPAckage ma loot a nie powinno.
+Wszystkie informacje mają być wybierane z puli, z wyjątkiem numeru paczki, suffixu, barcode, squarecode. Trzeba opracować system, w którym trzeba mieć wiele informacji aby zidentyfikować winningPackage - kilka informacji nie może wystarczyć, na tyle muszą być powtarzalne dane. Nadal na razie zostaw placeholdery prompt = testprompt+solution dla zagadek. Upewnij się, aby constraints były spełniane, w jednej paczce nie było więcej niż 1 item (jeśli nie da się inaczej to moze być maksymalnie 1 info + 1 item zwykły), a także odległości minimalne i maksymalne dla itemów muszą być spełniane. Zostaw prng, ono jest dobre. Dla pomocy i weryfikacji jak to ma działać: gra której rundy generujemy polega na znalezieniu swojej paczki w paczkomacie pełnym innych paczek, odkrywając kolejne skrytki i zbierając z paczek informacje o swojej własnej, której nie można niechcący otworzyć. W skrytkach są zagadki prowadzące do 1/dwóch następnych. Trudna daje kod otwarcia, a łatwa numer skrytki. Znajdź jeszcze wszystkie inne niedoskonałości tamtego generatora i co z nimi zrobić. Skup się w dużej mierze na tym aby było trudniej identyfikować paczkę. Na razie nie pisz kodu ale rozpisz jak to wszystko powinno wyglądać. Zadawaj pytania doprecyzowujące, ale konkretne. Zastanawiaj się głębiej nad odpowiedzią, bo to poważny tenat i skomplikowany projekt.
+
+
+Zauważ, że mamy 30 możliwych informacji. Aby gra nie była taka łatwa, to chcemy żeby tak minimum 20 z 30 informacji trzeba było zebrać aby zidentyfikować paczkę (albo nawet więcej). Niech to będzie jakiś parametr w argumentach. Dodaj też argument, który włącza dodanie 1 lub dwóch nieprawdziwych informacji jako itemów dla zmyłki. Dla pul przygotuj jakieś ciekawe zestawy danych. W poprzednim generatorze była info o kraju wysyłki, ale to zawsze była Polska, zmień to. Tak, twardo blokujemy więcej niż dwie sztuki czegoś. Dodaj do argumentów opcję strict która zwraca w takim wypadku błąd, a jeśli wyłączona to po prostu nie implementujemy wszystkich info które były wymagane. Ustandaryzuj argumenty do spójnego nazewnictwa, np. requestedItems i requestedPackageInfos, dodaj tez packageInfosSlotId, fillerItemsSlotId. Tak, winning package może mieć wewnętrzzne metadane. Dane które już mam i dla nich nie zmieniaj pul: "cardboard-grey""cardboard-white""paper-grey" "paper-white""stretchfilm""bubblewrap", "transparent""white""brown", "box""wrapped"envelope". itemy: crowbar, barcodeReader, squareCodeReader, weightScale, packageInfo, fillerItem, lockersMap. Typy filleritemów: "0""1""2""3""4". Przede wszystkim skup się na tym systemie, że trzbea znaleźć określony procent informacji żeby zidentyfikować paczkę, to ważne ale wymaga przemyślenia jak to musi działać, dlatego się głębiej nad tym zastanów. Kod podziel na odrębne pliki jak ci wygodnie, np. generator zagadek, prng, główny generator. Pamiętaj o błędach poprzedniego generatora i rób tak aby się nie powtórzyły.

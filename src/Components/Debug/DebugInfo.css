@@ -1,0 +1,54 @@
+.debugMenu {
+    position: fixed;
+    z-index: 100;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: start;
+    gap: 0.4rem;
+    background: color-mix(in srgb, var(--c-surfacehigh), transparent 30%);
+    backdrop-filter: blur(4px);
+    padding: 0.8rem;
+    border-radius: 0rem;
+}
+.debugInfo {
+     position: absolute;
+   top: 0; left: 0;
+    display: flex;
+    flex-direction: column;
+    gap: 0px;
+    z-index: 100;
+    height: 100%; width: 100%;
+    overflow: auto;
+    pointer-events: none;
+}
+.debugInfo span {
+    background: color-mix(in srgb, var(--c-surfacehigh), transparent 30%);
+    backdrop-filter: blur(4px);
+    border-radius: 0px;
+    color: white;
+    text-align: left;
+    font-size: 16px;
+    padding: 0 4px;
+    line-height: 16px;
+    display: flex;
+    gap: 2px;
+}
+.debugInfo .valspan {
+    background-color: #1c1c33;
+    border-radius: 6px;
+    color: white;
+    text-align: left;
+    font-size: 16px;
+    padding: 0 3px;
+    line-height: 16px;
+    pointer-events: all;
+}
+.debugInfo .wrapperHorizontal {
+    display: flex;
+    flex-direction: row;
+}
+.debugInfo .wrapperVertical {
+    display: flex;
+    flex-direction: column;
+}

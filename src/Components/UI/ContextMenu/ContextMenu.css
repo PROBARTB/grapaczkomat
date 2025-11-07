@@ -1,0 +1,10 @@
+.contextMenu {
+  opacity: 0;
+  transform: scale(0.9);
+  transition: ease, transform 0.25s ease;
+}
+
+.contextMenu.show {
+  opacity: 1;
+  transform: scale(1);
+}

@@ -1,0 +1,169 @@
+
+
+.package {
+  transform:
+    /* translate(var(--_offsetX), var(--_offsetY)) */
+    scale(1);
+
+  transition: transform 0.2s ease;
+  user-select: none;
+}
+.package.packageScaled {
+  transform:
+    /* translate(var(--_offsetX), var(--_offsetY)) */
+    scale(1.1);
+  transition: transform 0.2s ease;
+}
+
+.packageBody {
+  background: 0;
+  height: auto;
+}
+.packageLabel {
+  background: rgb(255, 255, 255);
+  width: calc(var(--_size) * 17);
+  padding: calc(var(--_size) * 0.12);
+  transition: transform 0.4s ease, top 0.4s ease, left 0.4s ease, width 0.4s ease, height 0.4s ease;
+}
+.packageLabel .grid{
+  display: grid;
+  grid-template-columns: 3fr 2fr 2fr 3fr;
+  background: black;
+  padding: calc(var(--_size) * 0.12);
+  gap: calc(var(--_size) * 0.12);
+}
+.packageLabel .labelSection {
+  display: flex;
+  flex-direction: column;
+  background: white;
+  color: black;
+  padding: calc(var(--_size) * 0.08);
+}
+.packageLabel .labelSection .inpostLogoBlack {
+  padding: 0 5%;
+  width: 100%;
+}
+.packageLabel .labelSection .textSmall {
+  font-weight: 750;
+  text-align: left;
+  font-size: calc(var(--_size) * 0.5);
+  line-height: calc(var(--_size) * 0.7);
+}
+.packageLabel .labelSection .textMedium {
+  font-weight: 750;
+  text-align: left;
+  font-size: calc(var(--_size) * 0.65);
+  line-height: calc(var(--_size) * 0.7);
+}
+.packageLabel .labelSection .textLarge {
+  font-weight: 750;
+  text-align: left;
+  font-size: calc(var(--_size) * 1.2);
+  line-height: calc(var(--_size) * 1.4);
+}
+
+
+.pkgScene {
+  --width: calc(var(--_width) * var(--_size));
+  --height: calc(var(--_height) * var(--_size));
+  --depth: calc(var(--_depth) * var(--_size));
+
+  --angle: calc(85deg * var(--view));
+
+  --h-top: calc(var(--depth) * cos(var(--angle)));
+  --h-front: calc(var(--height) * sin(var(--angle)));
+
+  position: relative;
+  vertical-align: top; 
+
+  width: var(--width);
+  /* Wysokość całkowita zależy od foreshortening frontu + “rzutowanej” góry */
+  /* height: calc(var(--height) * (1 - 0.35 * var(--view)) + var(--depth) * (0.35 + 0.25 * var(--view))); */
+  height: calc(var(--h-top) + var(--h-front));
+  margin: 0;
+  perspective: 1000px;
+  transform-style: preserve-3d;
+  display: inline-block;
+  /* tło materiału: dziedziczone na panelach przez background: inherit */
+  background: transparent;
+
+  transition: transform 0.4s ease, top 0.4s ease, left 0.4s ease, width 0.4s ease, height 0.4s ease;
+}
+.pkgFront, .pkgTop {
+  position: absolute;
+  width: var(--width);
+  background: var(--base);
+  box-shadow: inset 0 0 8px rgba(0,0,0,0.08);
+  transition: transform 0.4s ease, top 0.4s ease, left 0.4s ease, width 0.4s ease, height 0.4s ease;
+}
+.pkgFront {
+  height: var(--height);
+  left: 0;
+  top: var(--h-top);
+  transform-origin: top center;
+  transform:
+    translateY(-1px)
+    rotateX(calc(-80deg * ( 1 - var(--view))))
+    translateZ(0px);
+  box-shadow: 0 14px 22px rgba(0,0,0,0.12);
+  filter: brightness(calc(1 - 0.05 * var(--view)));
+}
+.pkgTop {
+  height: var(--depth);
+  left: 0;
+  top: calc((-1 * var(--depth)) + var(--h-top));
+  transform-origin: bottom center;
+  transform:
+    translateY(-0px)
+    rotateX(var(--angle))
+    translateZ(1px);
+  box-shadow: 0 14px 22px rgba(0,0,0,0.12);
+  filter: brightness(calc(1 + 0.04 * var(--view)));
+}
+
+
+
+/* Materials */
+.pkgScene .mat {
+  position: absolute;
+  background: var(--bg);
+  width: 100%;
+  height: 100%;
+  background-size: cover;
+  overflow: hidden;
+}
+
+.mat-cardboard-grey     { --base: #a57a44; --bg: url(/packages/cardboard-grey.png) }
+.mat-cardboard-white    { --base: #e7e3dc; --bg: url(/packages/cardboard-white.jpg) }
+.mat-paper-grey         { --base: #a57a44; --bg: url(/packages/paper-grey.jpg) }
+.mat-paper-white        { --base: #f2f2f2; --bg: url(/packages/paper-white.jpg) }
+.mat-bubblewrap         { --base: #5c7d88; --bg: url(/packages/bubblewrap.jpg) }
+.mat-stretchfilm        { --base: #383838; --bg: url(/packages/stretchfilm.jpg) }
+
+/* Tapes */
+.pkgScene .tape { 
+  position: absolute; 
+  pointer-events: none; 
+  background: var(--tape-bg);
+  background-size: cover;
+  background-repeat: repeat-y;
+}
+.pkgScene .tapeRotated { 
+  position: absolute; 
+  pointer-events: none; 
+  background: var(--tape-bg);
+  background-size: cover;
+  background-repeat: repeat-y;
+  transform-origin: top left;
+  transform: rotate(-90deg);
+}
+
+.tape-transparent   { --tape-bg: url(/packages/tape-transparent.png); }
+.tape-brown         { --tape-bg: url(/packages/tape-brown.png); }
+.tape-white         { --tape-bg: url(/packages/tape-white.png); }
+
+.CautionLabels {
+  display: flex;
+  justify-content: end;
+  gap: 0.3rem;
+}

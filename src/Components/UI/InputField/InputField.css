@@ -1,0 +1,28 @@
+
+.inputFieldContent {
+    display: flex;
+    gap: 1rem;
+    padding: 0.75rem 1rem;
+    align-items: center;
+    height: 100%;
+    flex: 1;
+}
+.inputField .GlassContent {
+    height: 100%;
+}
+.inputField {
+    transition: transform 0.3s ease;
+    position: relative;
+    display: flex;
+    gap: 0.5rem
+}
+.inputFieldInput {
+    background: transparent;
+  border: none;
+  outline: none;
+  color: #fff;
+  font-size: 1rem;
+  flex: 1;
+  align-items: center;
+  justify-content: center;
+}

@@ -1,0 +1,27 @@
+.inventoryItem {
+    cursor: pointer;
+    -webkit-user-drag: none;
+}
+
+.inventoryItemScene {
+    perspective: 1000px;
+    transform-style: preserve-3d;
+    --height: calc(var(--_height) * var(--_size));
+    --transformed-h: calc(var(--height) * cos(var(--angle)));
+    --angle: calc(90deg * (var(--_view)));
+    height: var(--transformed-h);
+}
+
+.inventoryItemBody {
+    transform-origin: top;
+    top: 0;
+    height: var(--height);
+    transform:
+        translateY(-1px)
+        rotateX(var(--angle))
+        translateZ(0px);
+}
+.inventoryItemBody img {
+    height: 100%;
+    filter: drop-shadow(0 0.5rem 0.25rem #0000005b);
+}
